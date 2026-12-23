@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Restaurant,City,Food_Category,Order_Date,Amount,Delivery_Time_Min,Rating,Payment_Method,Order_Status
+1001,103,Spice Hub,Bengaluru,Chinese,2026-03-28,380,32,2,Debit Card,Delivered
+1002,271,Burger House,Mumbai,South Indian,2026-03-17,937,21,4,Cash,Delivered
+1003,107,Burger House,Mumbai,Indian,2026-11-09,930,54,5,Credit Card,Delivered
+1004,72,Food Palace,Chennai,Indian,2026-08-02,1287,84,2,Cash,Delivered
+1005,189,Pizza Point,Bengaluru,Fast Food,2026-10-12,1017,79,2,UPI,Delivered
+1006,21,Spice Hub,Pune,Fast Food,2026-08-27,323,82,4,UPI,Delivered
+1007,103,Food Palace,Mumbai,Italian,2026-06-14,883,63,4,Debit Card,Cancelled
+1008,122,Pizza Point,Chennai,South Indian,2026-03-28,1269,66,5,Credit Card,Cancelled
+1009,215,Pizza Point,Bengaluru,Indian,2026-05-21,1064,43,1,UPI,Delivered
+1010,88,South Meals,Bengaluru,Fast Food,2026-06-09,1049,35,1,Credit Card,Delivered
+1011,100,Spice Hub,Pune,South Indian,2026-02-15,1153,23,3,Credit Card,Delivered
+1012,152,Pizza Point,Chennai,Fast Food,2026-04-22,144,61,2,Credit Card,Delivered
+1013,131,Food Palace,Bengaluru,Fast Food,2026-02-14,570,90,5,Credit Card,Delivered
+1014,150,South Meals,Mumbai,Indian,2026-09-04,133,56,2,Credit Card,Cancelled
+1015,258,Spice Hub,Pune,Indian,2026-04-14,752,65,5,Cash,Cancelled
+1016,294,Burger House,Chennai,Fast Food,2026-03-26,929,70,5,Debit Card,Delivered
+1017,192,Food Palace,Pune,Chinese,2026-05-14,320,65,5,Credit Card,Delivered
+1018,277,Pizza Point,Mumbai,Fast Food,2026-04-18,633,84,2,Cash,Delivered
+1019,161,Pizza Point,Chennai,Fast Food,2026-01-18,791,34,4,UPI,Delivered
+1020,22,Food Palace,Pune,Italian,2026-04-04,1490,41,2,Credit Card,Delivered
+1021,253,Pizza Point,Delhi,Italian,2026-05-30,1031,52,5,UPI,Delivered
+1022,236,South Meals,Mumbai,Italian,2026-09-03,940,86,3,Credit Card,Delivered
+1023,49,Spice Hub,Mumbai,Chinese,2026-10-16,1110,79,1,Cash,Delivered
+1024,59,South Meals,Mumbai,Chinese,2026-07-28,681,68,5,Cash,Delivered
+1025,170,Pizza Point,Delhi,Fast Food,2026-05-06,1239,38,3,Cash,Delivered
+1026,188,Burger House,Delhi,Italian,2026-08-23,338,61,4,Debit Card,Delivered
+1027,271,Spice Hub,Bengaluru,Chinese,2026-05-02,1458,85,5,UPI,Delivered
+1028,190,Spice Hub,Pune,Indian,2026-05-18,540,77,3,Debit Card,Delivered
+1029,175,Food Palace,Bengaluru,Fast Food,2026-04-25,247,71,5,Credit Card,Delivered
+1030,51,Food Palace,Pune,South Indian,2026-06-11,1132,69,2,UPI,Delivered
+1031,55,Burger House,Delhi,Fast Food,2026-07-20,1411,74,3,Cash,Delivered
+1032,244,Spice Hub,Delhi,South Indian,2026-08-22,487,76,2,UPI,Delivered
+1033,131,Burger House,Bengaluru,Italian,2026-01-28,1173,44,2,Cash,Delivered
+1034,135,Food Palace,Chennai,South Indian,2026-01-11,1015,36,3,Debit Card,Cancelled
+1035,21,Food Palace,Bengaluru,Italian,2026-07-25,737,89,1,Debit Card,Delivered
+1036,167,Spice Hub,Pune,Indian,2026-06-16,377,43,3,Cash,Delivered
+1037,274,South Meals,Bengaluru,South Indian,2026-09-04,1088,55,1,Cash,Delivered
+1038,89,Pizza Point,Mumbai,Fast Food,2026-02-16,1423,56,5,Credit Card,Delivered
+1039,14,Food Palace,Pune,Italian,2026-09-03,688,79,5,Debit Card,Delivered
+1040,242,Food Palace,Pune,Fast Food,2026-05-07,748,45,3,Debit Card,Cancelled
+1041,265,South Meals,Chennai,Chinese,2026-05-27,717,44,5,Credit Card,Delivered
+1042,53,South Meals,Delhi,Italian,2026-04-28,234,32,4,Debit Card,Delivered
+1043,92,Burger House,Pune,South Indian,2026-06-01,679,31,2,Cash,Cancelled
+1044,264,Burger House,Delhi,Italian,2026-03-13,1270,52,2,UPI,Delivered
+1045,35,Pizza Point,Bengaluru,Fast Food,2026-05-17,589,28,1,UPI,Delivered
+1046,206,Pizza Point,Mumbai,Indian,2026-06-24,577,70,5,Debit Card,Delivered
+1047,81,Spice Hub,Chennai,Italian,2026-10-16,1282,36,1,Credit Card,Delivered
+1048,50,Burger House,Delhi,South Indian,2026-01-19,483,81,2,Cash,Delivered
+1049,2,Food Palace,Pune,Chinese,2026-07-14,262,70,2,UPI,Delivered
+1050,54,Burger House,Delhi,Indian,2026-11-26,540,33,5,Cash,Delivered
+1051,106,Food Palace,Pune,Chinese,2026-06-24,1312,71,4,Debit Card,Delivered
+1052,260,South Meals,Delhi,Italian,2026-05-21,514,58,4,Debit Card,Delivered
+1053,191,Burger House,Pune,Fast Food,2026-09-03,1462,49,5,UPI,Delivered
+1054,218,South Meals,Bengaluru,Fast Food,2026-04-03,1304,15,5,Debit Card,Delivered
+1055,44,Pizza Point,Pune,South Indian,2026-08-27,387,66,1,Credit Card,Delivered
+1056,162,Pizza Point,Pune,Fast Food,2026-07-24,286,84,5,Debit Card,Delivered
+1057,202,Spice Hub,Mumbai,Indian,2026-02-17,1261,51,4,Debit Card,Cancelled
+1058,270,Burger House,Pune,Fast Food,2026-09-02,229,79,5,Debit Card,Delivered
+1059,271,South Meals,Mumbai,South Indian,2026-11-16,293,65,1,Cash,Delivered
+1060,215,Food Palace,Chennai,Italian,2026-11-13,415,15,1,Cash,Delivered
+1061,252,Pizza Point,Mumbai,Italian,2026-10-22,243,35,1,UPI,Delivered
+1062,190,Pizza Point,Bengaluru,Fast Food,2026-05-08,115,67,1,UPI,Delivered
+1063,296,Food Palace,Mumbai,Chinese,2026-10-09,1425,30,3,UPI,Delivered
+1064,213,South Meals,Chennai,Italian,2026-01-17,522,75,5,Debit Card,Delivered
+1065,208,South Meals,Bengaluru,Fast Food,2026-03-12,344,68,2,Cash,Delivered
+1066,237,Burger House,Delhi,South Indian,2026-09-26,1026,54,5,Credit Card,Delivered
+1067,53,Burger House,Delhi,Fast Food,2026-11-21,1230,40,3,Debit Card,Delivered
+1068,280,Spice Hub,Mumbai,Italian,2026-10-09,1211,79,1,Debit Card,Delivered
+1069,217,Pizza Point,Mumbai,South Indian,2026-11-01,228,88,3,Debit Card,Delivered
+1070,252,Burger House,Chennai,Fast Food,2026-01-07,1006,78,4,Credit Card,Delivered
+1071,188,South Meals,Chennai,Indian,2026-11-10,986,57,4,UPI,Delivered
+1072,41,Food Palace,Pune,South Indian,2026-11-01,440,31,5,Credit Card,Delivered
+1073,157,South Meals,Chennai,Indian,2026-04-13,103,73,5,UPI,Delivered
+1074,15,Pizza Point,Pune,Chinese,2026-11-05,1450,37,2,Credit Card,Delivered
+1075,65,South Meals,Bengaluru,South Indian,2026-07-12,405,21,2,Cash,Delivered
+1076,9,Spice Hub,Mumbai,Indian,2026-08-29,1007,58,4,Debit Card,Delivered
+1077,129,Pizza Point,Bengaluru,Italian,2026-03-03,706,67,1,Debit Card,Delivered
+1078,136,Food Palace,Chennai,Italian,2026-01-17,1348,85,3,Debit Card,Delivered
+1079,63,Spice Hub,Bengaluru,Chinese,2026-06-20,1471,48,2,UPI,Delivered
+1080,139,Pizza Point,Bengaluru,South Indian,2026-01-25,1091,60,2,Credit Card,Delivered
+1081,81,Food Palace,Bengaluru,South Indian,2026-09-08,420,82,1,Cash,Delivered
+1082,163,Spice Hub,Chennai,South Indian,2026-09-10,658,30,1,Credit Card,Cancelled
+1083,289,Spice Hub,Bengaluru,Chinese,2026-07-26,1304,85,5,Debit Card,Delivered
+1084,261,Pizza Point,Pune,South Indian,2026-01-29,717,33,3,Cash,Delivered
+1085,231,Burger House,Chennai,Italian,2026-04-27,810,16,1,Cash,Cancelled
+1086,41,Spice Hub,Bengaluru,Indian,2026-10-09,1231,24,2,Debit Card,Delivered
+1087,28,Spice Hub,Chennai,Italian,2026-05-24,630,64,2,Credit Card,Delivered
+1088,135,Food Palace,Delhi,Italian,2026-01-25,509,26,4,Debit Card,Delivered
+1089,201,South Meals,Pune,Indian,2026-11-06,1419,84,1,Credit Card,Delivered
+1090,268,Pizza Point,Bengaluru,Italian,2026-06-05,917,36,5,Cash,Delivered
+1091,33,Pizza Point,Delhi,Chinese,2026-03-14,1294,46,3,Cash,Delivered
+1092,48,Burger House,Delhi,Indian,2026-04-30,1454,15,5,Debit Card,Delivered
+1093,62,Burger House,Chennai,Italian,2026-11-08,592,68,2,Cash,Delivered
+1094,216,Pizza Point,Delhi,Fast Food,2026-11-17,1318,72,5,UPI,Delivered
+1095,293,Burger House,Pune,Italian,2026-04-03,111,84,2,Cash,Delivered
+1096,99,Food Palace,Pune,Chinese,2026-03-27,294,32,2,UPI,Delivered
+1097,172,Pizza Point,Mumbai,South Indian,2026-04-28,589,20,2,Cash,Delivered
+1098,214,Burger House,Pune,Italian,2026-08-21,894,59,2,Debit Card,Delivered
+1099,35,Pizza Point,Delhi,South Indian,2026-07-18,980,37,2,Debit Card,Delivered
+1100,227,South Meals,Pune,Fast Food,2026-07-25,281,37,4,UPI,Delivered
+1101,101,Spice Hub,Chennai,Italian,2026-05-27,1061,40,5,Debit Card,Delivered
+1102,131,Pizza Point,Mumbai,Indian,2026-09-28,755,21,4,Cash,Delivered
+1103,257,Spice Hub,Delhi,South Indian,2026-05-19,1439,58,4,Cash,Delivered
+1104,5,Burger House,Mumbai,Fast Food,2026-06-30,793,41,1,Debit Card,Delivered
+1105,218,Spice Hub,Delhi,Indian,2026-01-30,129,40,1,Cash,Cancelled
+1106,255,Pizza Point,Chennai,Indian,2026-02-26,1219,50,1,Credit Card,Delivered
+1107,283,South Meals,Mumbai,Indian,2026-08-20,877,69,3,Credit Card,Delivered
+1108,207,Burger House,Bengaluru,Indian,2026-05-26,543,78,1,Cash,Delivered
+1109,15,Pizza Point,Delhi,Italian,2026-02-17,397,71,5,Debit Card,Delivered
+1110,42,Burger House,Bengaluru,Italian,2026-07-13,907,83,4,UPI,Delivered
+1111,179,Food Palace,Mumbai,Italian,2026-08-12,944,75,5,Debit Card,Delivered
+1112,63,Spice Hub,Bengaluru,Fast Food,2026-05-16,1115,16,1,UPI,Delivered
+1113,231,Food Palace,Bengaluru,Fast Food,2026-01-22,1484,69,3,Debit Card,Cancelled
+1114,241,Pizza Point,Mumbai,Fast Food,2026-01-06,1497,52,3,Cash,Delivered
+1115,52,South Meals,Chennai,Chinese,2026-07-23,653,43,4,Credit Card,Delivered
+1116,96,Burger House,Bengaluru,Fast Food,2026-08-27,402,40,5,Debit Card,Delivered
+1117,222,Spice Hub,Bengaluru,Italian,2026-07-04,520,49,2,UPI,Cancelled
+1118,231,Burger House,Chennai,Italian,2026-10-19,1369,81,5,Credit Card,Delivered
+1119,237,Pizza Point,Bengaluru,Chinese,2026-08-08,1360,43,1,UPI,Delivered
+1120,143,Burger House,Bengaluru,Chinese,2026-04-26,284,48,2,Cash,Cancelled
+1121,171,Spice Hub,Bengaluru,Fast Food,2026-11-09,567,55,3,Credit Card,Delivered
+1122,29,Pizza Point,Pune,South Indian,2026-02-18,853,55,4,UPI,Delivered
+1123,36,Burger House,Chennai,Chinese,2026-06-22,462,37,4,Debit Card,Delivered
+1124,13,South Meals,Bengaluru,Indian,2026-03-23,1406,85,3,Cash,Delivered
+1125,160,Pizza Point,Chennai,Italian,2026-11-18,435,17,1,Cash,Delivered
+1126,187,Pizza Point,Delhi,Indian,2026-11-29,261,72,3,Cash,Delivered
+1127,243,South Meals,Delhi,Italian,2026-02-14,1283,46,1,Debit Card,Delivered
+1128,86,Food Palace,Bengaluru,Italian,2026-01-20,1445,45,2,Debit Card,Delivered
+1129,284,Spice Hub,Chennai,Chinese,2026-08-09,111,57,3,Credit Card,Delivered
+1130,66,Food Palace,Chennai,Chinese,2026-05-03,1196,21,1,Debit Card,Delivered
+1131,170,Burger House,Chennai,Indian,2026-08-22,687,15,2,Credit Card,Delivered
+1132,45,South Meals,Pune,Italian,2026-08-09,300,75,3,Cash,Delivered
+1133,62,Food Palace,Delhi,Indian,2026-11-19,621,28,4,Credit Card,Delivered
+1134,134,Pizza Point,Chennai,South Indian,2026-01-03,604,66,3,UPI,Delivered
+1135,284,Burger House,Chennai,Indian,2026-07-01,887,20,5,Cash,Delivered
+1136,28,Burger House,Pune,Fast Food,2026-07-25,1162,24,3,Cash,Delivered
+1137,108,Food Palace,Pune,Indian,2026-11-16,159,85,5,Credit Card,Delivered
+1138,44,Food Palace,Chennai,Fast Food,2026-02-09,677,44,2,Cash,Delivered
+1139,286,South Meals,Mumbai,Fast Food,2026-02-28,420,35,3,Debit Card,Delivered
+1140,128,Spice Hub,Chennai,Fast Food,2026-03-03,1022,74,2,UPI,Delivered
+1141,231,Food Palace,Chennai,South Indian,2026-05-12,668,88,2,Credit Card,Delivered
+1142,190,Food Palace,Pune,Indian,2026-03-01,1201,77,1,Credit Card,Delivered
+1143,225,Pizza Point,Pune,Indian,2026-11-27,1317,56,2,Cash,Delivered
+1144,283,Burger House,Chennai,South Indian,2026-05-02,1408,65,2,Debit Card,Delivered
+1145,121,Spice Hub,Chennai,Italian,2026-04-17,626,78,3,Cash,Cancelled
+1146,116,Pizza Point,Chennai,Chinese,2026-04-06,623,90,3,Cash,Delivered
+1147,233,South Meals,Pune,Indian,2026-08-23,712,70,4,Credit Card,Delivered
+1148,259,South Meals,Chennai,Chinese,2026-03-03,1279,55,1,Cash,Delivered
+1149,198,Food Palace,Chennai,South Indian,2026-09-13,1463,46,2,UPI,Delivered
+1150,137,Food Palace,Bengaluru,Italian,2026-02-18,224,29,1,Cash,Cancelled
+1151,165,South Meals,Mumbai,Italian,2026-06-08,970,76,5,Cash,Delivered
+1152,225,Food Palace,Delhi,Italian,2026-05-04,379,41,2,Credit Card,Delivered
+1153,234,Spice Hub,Mumbai,South Indian,2026-11-13,1016,42,1,Cash,Delivered
+1154,172,Food Palace,Bengaluru,Fast Food,2026-07-26,721,78,4,Debit Card,Delivered
+1155,152,Burger House,Delhi,Fast Food,2026-02-17,945,73,4,Credit Card,Delivered
+1156,160,Food Palace,Chennai,Chinese,2026-05-16,773,72,2,Cash,Delivered
+1157,96,Pizza Point,Bengaluru,Fast Food,2026-07-20,1251,16,5,UPI,Delivered
+1158,233,Spice Hub,Chennai,Fast Food,2026-09-07,413,50,4,UPI,Delivered
+1159,180,Pizza Point,Pune,Italian,2026-11-10,431,85,4,Credit Card,Delivered
+1160,113,Pizza Point,Bengaluru,Italian,2026-11-14,1273,27,5,Credit Card,Delivered
+1161,52,Burger House,Pune,Chinese,2026-10-22,135,29,1,Cash,Delivered
+1162,268,Spice Hub,Bengaluru,Indian,2026-11-10,1145,74,4,Debit Card,Delivered
+1163,295,Spice Hub,Bengaluru,Chinese,2026-07-28,305,36,3,Cash,Delivered
+1164,113,Spice Hub,Pune,Chinese,2026-07-30,738,77,4,UPI,Delivered
+1165,101,Spice Hub,Delhi,South Indian,2026-07-11,947,89,1,Debit Card,Delivered
+1166,113,Spice Hub,Mumbai,South Indian,2026-02-13,1479,88,1,Debit Card,Delivered
+1167,81,Burger House,Chennai,Chinese,2026-01-29,539,39,2,Debit Card,Cancelled
+1168,187,Food Palace,Bengaluru,Chinese,2026-02-28,828,62,3,Cash,Delivered
+1169,113,Pizza Point,Chennai,Chinese,2026-03-12,1219,57,1,UPI,Delivered
+1170,2,Spice Hub,Pune,Fast Food,2026-04-02,1040,52,5,Credit Card,Delivered
+1171,130,Food Palace,Chennai,South Indian,2026-09-22,263,55,3,Cash,Delivered
+1172,220,Food Palace,Pune,Chinese,2026-08-08,247,59,3,Credit Card,Delivered
+1173,54,Pizza Point,Chennai,Italian,2026-08-03,393,54,5,Debit Card,Delivered
+1174,224,Burger House,Mumbai,Italian,2026-10-04,294,31,4,Debit Card,Delivered
+1175,225,South Meals,Mumbai,Fast Food,2026-03-05,762,71,5,Cash,Cancelled
+1176,126,South Meals,Mumbai,Fast Food,2026-10-19,579,16,5,UPI,Delivered
+1177,130,Food Palace,Mumbai,Indian,2026-09-02,222,76,4,Debit Card,Delivered
+1178,53,Pizza Point,Mumbai,Indian,2026-03-03,798,23,4,Credit Card,Delivered
+1179,172,South Meals,Mumbai,Indian,2026-11-28,1064,82,4,Credit Card,Delivered
+1180,218,Food Palace,Pune,Fast Food,2026-06-19,760,31,4,Cash,Delivered
+1181,160,Burger House,Bengaluru,Fast Food,2026-09-26,1227,64,4,Credit Card,Delivered
+1182,198,South Meals,Chennai,Fast Food,2026-09-24,809,54,5,UPI,Cancelled
+1183,247,Food Palace,Mumbai,Italian,2026-02-23,495,72,2,Debit Card,Cancelled
+1184,203,Food Palace,Pune,Fast Food,2026-01-16,1011,89,2,Credit Card,Delivered
+1185,184,Spice Hub,Pune,Italian,2026-01-08,1460,35,1,Credit Card,Delivered
+1186,123,Burger House,Pune,Indian,2026-04-14,1104,32,2,Debit Card,Delivered
+1187,255,Spice Hub,Bengaluru,Indian,2026-02-28,1265,69,2,Cash,Delivered
+1188,294,Pizza Point,Chennai,Indian,2026-11-09,416,43,5,Credit Card,Delivered
+1189,280,Spice Hub,Bengaluru,Chinese,2026-02-09,780,38,4,Cash,Delivered
+1190,98,Spice Hub,Delhi,Chinese,2026-08-25,1433,88,4,Cash,Delivered
+1191,198,South Meals,Pune,South Indian,2026-04-04,594,31,5,Credit Card,Delivered
+1192,240,Food Palace,Delhi,South Indian,2026-08-10,655,32,2,UPI,Delivered
+1193,144,Burger House,Mumbai,South Indian,2026-07-23,709,56,5,Cash,Delivered
+1194,97,Spice Hub,Mumbai,Chinese,2026-05-18,208,59,1,Credit Card,Delivered
+1195,201,Burger House,Bengaluru,Chinese,2026-10-27,471,31,4,Cash,Delivered
+1196,124,Spice Hub,Chennai,South Indian,2026-07-26,954,87,3,Debit Card,Delivered
+1197,187,Pizza Point,Delhi,South Indian,2026-03-22,715,28,1,UPI,Delivered
+1198,259,Spice Hub,Chennai,Fast Food,2026-08-06,867,63,1,UPI,Delivered
+1199,148,South Meals,Bengaluru,South Indian,2026-01-02,305,43,5,Debit Card,Delivered
+1200,252,Food Palace,Mumbai,Fast Food,2026-06-27,946,18,2,Debit Card,Delivered
+1201,147,Pizza Point,Chennai,Italian,2026-10-06,142,34,4,Cash,Delivered
+1202,148,Spice Hub,Chennai,Chinese,2026-05-26,964,61,3,Debit Card,Delivered
+1203,199,Burger House,Mumbai,South Indian,2026-11-14,1368,23,1,UPI,Delivered
+1204,128,Pizza Point,Delhi,Chinese,2026-08-12,1410,41,3,Debit Card,Delivered
+1205,39,Pizza Point,Mumbai,Chinese,2026-03-03,1478,29,2,Credit Card,Delivered
+1206,129,Spice Hub,Chennai,Chinese,2026-10-21,884,33,2,Credit Card,Delivered
+1207,267,Pizza Point,Delhi,Italian,2026-08-27,575,66,3,Cash,Delivered
+1208,151,Burger House,Delhi,Indian,2026-07-14,182,40,4,UPI,Delivered
+1209,298,Pizza Point,Mumbai,South Indian,2026-06-15,1233,40,2,Credit Card,Delivered
+1210,99,Burger House,Chennai,Indian,2026-08-10,289,40,3,Debit Card,Delivered
+1211,263,Spice Hub,Bengaluru,Indian,2026-03-02,899,60,1,Credit Card,Delivered
+1212,252,Food Palace,Chennai,Indian,2026-05-09,1035,63,3,Credit Card,Delivered
+1213,144,Pizza Point,Pune,Chinese,2026-06-22,350,67,3,Cash,Delivered
+1214,112,Food Palace,Bengaluru,Fast Food,2026-06-05,390,17,5,Debit Card,Cancelled
+1215,60,Burger House,Delhi,Chinese,2026-04-20,1324,80,2,Debit Card,Delivered
+1216,2,Pizza Point,Bengaluru,Chinese,2026-09-26,425,56,4,Debit Card,Delivered
+1217,254,South Meals,Delhi,Indian,2026-10-05,936,33,4,Cash,Delivered
+1218,140,Food Palace,Delhi,Chinese,2026-03-15,607,31,5,Debit Card,Delivered
+1219,37,Pizza Point,Bengaluru,Indian,2026-07-26,830,47,4,Debit Card,Delivered
+1220,160,Food Palace,Delhi,Fast Food,2026-10-06,171,90,3,Credit Card,Delivered
+1221,9,Pizza Point,Delhi,South Indian,2026-11-22,1370,63,5,Credit Card,Delivered
+1222,233,Spice Hub,Pune,Indian,2026-07-23,740,70,1,Debit Card,Delivered
+1223,99,Food Palace,Chennai,Fast Food,2026-06-10,1039,77,2,UPI,Delivered
+1224,147,South Meals,Chennai,South Indian,2026-01-28,707,17,2,UPI,Delivered
+1225,208,South Meals,Pune,Italian,2026-09-14,665,63,2,Debit Card,Cancelled
+1226,131,Burger House,Bengaluru,Indian,2026-06-14,1467,69,3,UPI,Delivered
+1227,152,Pizza Point,Mumbai,Indian,2026-03-04,153,40,1,Cash,Delivered
+1228,54,Food Palace,Mumbai,Italian,2026-01-22,627,86,5,Credit Card,Delivered
+1229,120,Burger House,Mumbai,Italian,2026-03-11,710,66,5,Cash,Delivered
+1230,161,Food Palace,Pune,Indian,2026-04-06,292,21,2,Credit Card,Delivered
+1231,116,Pizza Point,Pune,Italian,2026-06-12,157,60,1,UPI,Delivered
+1232,75,South Meals,Delhi,Chinese,2026-03-20,1234,60,1,UPI,Delivered
+1233,113,Spice Hub,Mumbai,South Indian,2026-01-05,228,30,1,Debit Card,Delivered
+1234,104,South Meals,Bengaluru,South Indian,2026-11-12,805,38,4,UPI,Cancelled
+1235,254,Burger House,Bengaluru,South Indian,2026-04-30,951,75,4,UPI,Delivered
+1236,227,Spice Hub,Mumbai,Chinese,2026-10-29,1449,68,2,Debit Card,Delivered
+1237,112,Burger House,Mumbai,Italian,2026-06-27,107,76,1,Debit Card,Delivered
+1238,99,Pizza Point,Mumbai,Fast Food,2026-06-25,128,15,1,Credit Card,Cancelled
+1239,153,Spice Hub,Pune,Italian,2026-08-05,1235,63,5,UPI,Delivered
+1240,194,Burger House,Pune,Indian,2026-02-25,1046,39,5,Credit Card,Delivered
+1241,163,Pizza Point,Pune,South Indian,2026-07-06,230,24,2,Credit Card,Delivered
+1242,208,South Meals,Chennai,Italian,2026-08-20,287,30,1,Cash,Delivered
+1243,169,Pizza Point,Bengaluru,Fast Food,2026-09-12,808,72,2,UPI,Cancelled
+1244,161,Food Palace,Bengaluru,Indian,2026-04-14,1487,86,5,UPI,Delivered
+1245,68,Pizza Point,Delhi,Chinese,2026-03-18,1327,43,5,Cash,Delivered
+1246,289,Pizza Point,Pune,Chinese,2026-08-18,311,20,4,Credit Card,Delivered
+1247,277,Food Palace,Chennai,Fast Food,2026-09-15,375,30,2,UPI,Delivered
+1248,135,Burger House,Chennai,Indian,2026-09-21,1196,34,2,Credit Card,Delivered
+1249,195,Burger House,Bengaluru,South Indian,2026-11-27,342,85,1,Cash,Delivered
+1250,128,Pizza Point,Pune,Italian,2026-07-01,1225,57,1,Debit Card,Delivered
+1251,33,Food Palace,Delhi,Indian,2026-09-13,1086,40,4,Credit Card,Delivered
+1252,176,Food Palace,Pune,Chinese,2026-02-07,784,85,3,UPI,Cancelled
+1253,22,South Meals,Mumbai,Fast Food,2026-06-25,270,47,3,Debit Card,Delivered
+1254,238,Burger House,Pune,Fast Food,2026-01-27,752,40,3,Credit Card,Delivered
+1255,158,Spice Hub,Mumbai,Italian,2026-10-03,287,59,2,Credit Card,Delivered
+1256,38,Burger House,Mumbai,Fast Food,2026-05-20,1209,77,2,Debit Card,Delivered
+1257,230,Burger House,Delhi,Fast Food,2026-10-26,151,81,5,Debit Card,Delivered
+1258,51,South Meals,Bengaluru,Indian,2026-10-14,210,66,2,Debit Card,Delivered
+1259,264,Spice Hub,Pune,South Indian,2026-04-01,976,82,2,UPI,Delivered
+1260,283,South Meals,Mumbai,Italian,2026-03-02,1166,40,2,UPI,Delivered
+1261,27,Spice Hub,Pune,Indian,2026-06-12,310,89,4,Credit Card,Delivered
+1262,226,Pizza Point,Bengaluru,South Indian,2026-05-23,1323,16,2,Credit Card,Delivered
+1263,277,Spice Hub,Bengaluru,Indian,2026-09-10,957,28,1,Cash,Cancelled
+1264,286,South Meals,Chennai,Indian,2026-09-26,726,44,1,UPI,Delivered
+1265,97,Burger House,Bengaluru,Fast Food,2026-10-18,1149,63,5,Credit Card,Delivered
+1266,284,Spice Hub,Delhi,South Indian,2026-07-06,398,26,4,Debit Card,Delivered
+1267,147,Spice Hub,Mumbai,Italian,2026-10-31,1200,58,1,Debit Card,Cancelled
+1268,4,Food Palace,Chennai,Italian,2026-10-18,1023,47,4,UPI,Delivered
+1269,35,Burger House,Delhi,South Indian,2026-03-27,236,27,4,Debit Card,Delivered
+1270,192,Pizza Point,Pune,Fast Food,2026-06-15,1143,40,5,Cash,Delivered
+1271,49,South Meals,Mumbai,Chinese,2026-04-24,539,35,4,Credit Card,Delivered
+1272,17,Pizza Point,Bengaluru,Indian,2026-07-02,310,42,2,Credit Card,Delivered
+1273,172,Burger House,Mumbai,Fast Food,2026-07-26,851,62,4,Credit Card,Delivered
+1274,220,Spice Hub,Pune,South Indian,2026-09-13,534,54,5,UPI,Delivered
+1275,158,Spice Hub,Chennai,Indian,2026-08-23,879,80,5,Debit Card,Cancelled
+1276,46,Burger House,Chennai,Italian,2026-01-03,1330,87,5,Cash,Delivered
+1277,6,Spice Hub,Chennai,Chinese,2026-07-27,538,37,1,UPI,Delivered
+1278,99,Spice Hub,Bengaluru,Italian,2026-07-16,765,62,2,Credit Card,Delivered
+1279,233,Spice Hub,Delhi,South Indian,2026-05-05,1165,16,1,Cash,Delivered
+1280,37,South Meals,Delhi,Indian,2026-05-18,510,34,3,Credit Card,Delivered
+1281,280,South Meals,Mumbai,South Indian,2026-01-25,905,73,2,Credit Card,Delivered
+1282,181,Food Palace,Bengaluru,Indian,2026-03-09,709,60,4,UPI,Delivered
+1283,95,Pizza Point,Chennai,Fast Food,2026-03-02,526,17,5,Credit Card,Delivered
+1284,99,Burger House,Chennai,Chinese,2026-01-29,1398,69,3,Cash,Delivered
+1285,188,Burger House,Pune,Fast Food,2026-01-19,1001,26,2,Credit Card,Delivered
+1286,116,Burger House,Pune,Fast Food,2026-06-20,1041,54,1,Debit Card,Delivered
+1287,191,Food Palace,Chennai,South Indian,2026-03-15,841,80,5,Credit Card,Delivered
+1288,253,South Meals,Chennai,Chinese,2026-03-02,1492,30,1,UPI,Delivered
+1289,161,Food Palace,Bengaluru,Indian,2026-06-02,1343,48,2,Cash,Delivered
+1290,256,Burger House,Delhi,Indian,2026-10-03,1355,58,2,UPI,Delivered
+1291,128,Pizza Point,Pune,Italian,2026-02-17,427,20,3,Debit Card,Delivered
+1292,18,Spice Hub,Delhi,Indian,2026-07-30,151,78,4,Credit Card,Delivered
+1293,281,South Meals,Bengaluru,South Indian,2026-05-19,475,36,1,UPI,Delivered
+1294,223,South Meals,Chennai,Fast Food,2026-04-20,362,32,3,UPI,Delivered
+1295,54,Food Palace,Delhi,Fast Food,2026-07-02,366,26,5,UPI,Delivered
+1296,58,South Meals,Chennai,Fast Food,2026-01-28,458,66,4,UPI,Delivered
+1297,174,Burger House,Chennai,Chinese,2026-07-16,1440,65,3,Debit Card,Delivered
+1298,280,Burger House,Mumbai,Indian,2026-07-10,1447,85,1,Debit Card,Delivered
+1299,114,Food Palace,Delhi,South Indian,2026-11-11,751,62,2,Credit Card,Cancelled
+1300,288,Burger House,Delhi,Chinese,2026-02-20,145,33,5,Credit Card,Delivered
+1301,151,Pizza Point,Chennai,Italian,2026-05-29,699,20,1,Cash,Delivered
+1302,127,Food Palace,Bengaluru,South Indian,2026-09-25,819,41,4,Debit Card,Delivered
+1303,155,Pizza Point,Mumbai,South Indian,2026-02-19,1392,67,4,UPI,Delivered
+1304,273,Spice Hub,Chennai,South Indian,2026-09-03,700,62,2,UPI,Delivered
+1305,104,Pizza Point,Pune,Fast Food,2026-04-23,480,21,2,Cash,Delivered
+1306,299,Spice Hub,Pune,South Indian,2026-06-19,217,73,5,UPI,Delivered
+1307,246,Spice Hub,Mumbai,Indian,2026-06-15,215,83,5,Cash,Delivered
+1308,176,Pizza Point,Bengaluru,South Indian,2026-01-14,359,25,2,Credit Card,Cancelled
+1309,39,Food Palace,Chennai,Fast Food,2026-07-22,1198,29,2,Debit Card,Delivered
+1310,170,Burger House,Delhi,South Indian,2026-10-15,404,78,4,Cash,Delivered
+1311,247,Burger House,Mumbai,Italian,2026-07-08,106,17,2,UPI,Delivered
+1312,26,Spice Hub,Bengaluru,Italian,2026-06-04,465,83,3,Cash,Delivered
+1313,13,Spice Hub,Delhi,Fast Food,2026-02-24,622,37,1,Credit Card,Delivered
+1314,36,Food Palace,Pune,Indian,2026-07-01,1471,67,2,UPI,Delivered
+1315,173,South Meals,Pune,Indian,2026-07-29,1338,51,5,Credit Card,Delivered
+1316,20,Pizza Point,Delhi,Chinese,2026-03-16,528,23,3,Credit Card,Delivered
+1317,264,Spice Hub,Mumbai,Fast Food,2026-10-04,890,29,5,Cash,Delivered
+1318,142,Burger House,Pune,South Indian,2026-05-13,846,17,3,Credit Card,Delivered
+1319,143,Food Palace,Chennai,Fast Food,2026-02-28,466,84,2,UPI,Delivered
+1320,92,Pizza Point,Delhi,Chinese,2026-07-01,412,31,1,Credit Card,Delivered
+1321,288,Food Palace,Delhi,Fast Food,2026-11-17,637,40,5,Credit Card,Cancelled
+1322,215,Pizza Point,Pune,Fast Food,2026-03-05,1020,35,3,Cash,Cancelled
+1323,51,Pizza Point,Mumbai,Chinese,2026-11-23,1177,86,4,Credit Card,Delivered
+1324,153,Spice Hub,Chennai,Indian,2026-09-17,964,35,2,Debit Card,Delivered
+1325,186,Food Palace,Mumbai,South Indian,2026-07-12,1287,25,1,Cash,Delivered
+1326,63,Food Palace,Bengaluru,Chinese,2026-05-23,881,52,2,Cash,Delivered
+1327,190,Burger House,Bengaluru,Italian,2026-04-14,433,86,4,UPI,Cancelled
+1328,125,Burger House,Pune,Indian,2026-08-02,897,49,1,UPI,Delivered
+1329,150,Spice Hub,Pune,Italian,2026-08-30,447,28,4,UPI,Delivered
+1330,58,Spice Hub,Pune,Indian,2026-07-28,372,28,2,UPI,Delivered
+1331,180,South Meals,Bengaluru,South Indian,2026-04-03,1062,24,3,Debit Card,Delivered
+1332,170,Burger House,Mumbai,South Indian,2026-05-22,819,26,2,Cash,Delivered
+1333,271,Pizza Point,Mumbai,Fast Food,2026-04-22,599,52,2,Credit Card,Delivered
+1334,54,Food Palace,Pune,Italian,2026-02-28,1216,48,2,UPI,Delivered
+1335,101,Spice Hub,Chennai,Indian,2026-02-12,784,55,5,UPI,Delivered
+1336,264,Food Palace,Mumbai,South Indian,2026-07-26,178,24,4,UPI,Delivered
+1337,53,Food Palace,Bengaluru,Chinese,2026-09-25,721,31,4,Credit Card,Delivered
+1338,60,South Meals,Delhi,South Indian,2026-10-23,1340,31,4,UPI,Delivered
+1339,108,Burger House,Delhi,Chinese,2026-04-28,1046,81,5,Credit Card,Delivered
+1340,5,Spice Hub,Delhi,Indian,2026-01-20,457,76,3,Cash,Delivered
+1341,103,Food Palace,Chennai,South Indian,2026-08-10,717,15,2,Cash,Cancelled
+1342,196,Spice Hub,Pune,South Indian,2026-06-15,606,26,3,Cash,Cancelled
+1343,262,Pizza Point,Bengaluru,Indian,2026-05-11,1304,18,5,Debit Card,Cancelled
+1344,47,South Meals,Chennai,South Indian,2026-06-05,675,56,4,Credit Card,Delivered
+1345,144,Pizza Point,Bengaluru,Chinese,2026-07-03,1369,27,2,UPI,Delivered
+1346,269,Spice Hub,Bengaluru,South Indian,2026-03-31,343,18,1,UPI,Delivered
+1347,124,Spice Hub,Pune,Italian,2026-04-04,605,83,1,UPI,Delivered
+1348,106,Burger House,Delhi,Fast Food,2026-01-13,521,33,3,UPI,Cancelled
+1349,158,Food Palace,Pune,Chinese,2026-11-18,1443,16,4,Debit Card,Delivered
+1350,147,Food Palace,Chennai,Italian,2026-10-20,1210,26,1,UPI,Delivered
+1351,145,Pizza Point,Chennai,Indian,2026-08-18,316,88,3,Debit Card,Cancelled
+1352,120,South Meals,Chennai,Chinese,2026-11-18,1401,20,5,Credit Card,Delivered
+1353,275,Food Palace,Pune,Fast Food,2026-10-19,1108,22,3,Cash,Delivered
+1354,92,Burger House,Bengaluru,Fast Food,2026-01-26,1292,65,3,UPI,Delivered
+1355,58,Pizza Point,Bengaluru,Indian,2026-03-16,429,25,3,Cash,Delivered
+1356,229,Pizza Point,Mumbai,Indian,2026-10-26,749,77,2,Credit Card,Delivered
+1357,117,Burger House,Chennai,Chinese,2026-05-30,490,71,3,Credit Card,Delivered
+1358,279,South Meals,Bengaluru,South Indian,2026-05-28,480,26,3,UPI,Delivered
+1359,127,Burger House,Mumbai,Indian,2026-01-08,1429,87,2,Credit Card,Delivered
+1360,129,South Meals,Bengaluru,South Indian,2026-01-29,841,16,2,Cash,Delivered
+1361,58,Burger House,Chennai,Italian,2026-10-23,919,22,5,UPI,Delivered
+1362,122,Burger House,Delhi,Fast Food,2026-07-28,772,25,4,Debit Card,Delivered
+1363,1,Spice Hub,Chennai,South Indian,2026-05-08,612,67,1,UPI,Delivered
+1364,239,Pizza Point,Pune,Fast Food,2026-04-26,1048,24,1,Cash,Cancelled
+1365,290,Burger House,Bengaluru,South Indian,2026-05-24,1311,22,3,UPI,Delivered
+1366,96,Burger House,Bengaluru,Italian,2026-11-14,1029,50,5,UPI,Delivered
+1367,126,Food Palace,Pune,Indian,2026-08-23,1012,90,3,Cash,Delivered
+1368,118,Pizza Point,Pune,Italian,2026-01-07,743,28,1,UPI,Delivered
+1369,48,Food Palace,Delhi,Indian,2026-02-14,526,68,2,UPI,Delivered
+1370,89,Pizza Point,Bengaluru,Indian,2026-08-27,601,35,4,Cash,Delivered
+1371,237,Food Palace,Bengaluru,Fast Food,2026-06-04,829,64,5,Credit Card,Delivered
+1372,272,Burger House,Delhi,Italian,2026-06-30,1383,53,2,Cash,Delivered
+1373,189,Burger House,Mumbai,South Indian,2026-08-03,170,34,4,UPI,Delivered
+1374,192,Spice Hub,Delhi,Italian,2026-03-29,577,21,5,Debit Card,Cancelled
+1375,69,Food Palace,Chennai,Fast Food,2026-09-13,1301,23,5,Debit Card,Delivered
+1376,278,South Meals,Bengaluru,Indian,2026-03-14,556,15,1,Cash,Cancelled
+1377,247,Spice Hub,Pune,Fast Food,2026-06-28,288,40,2,Debit Card,Delivered
+1378,76,Food Palace,Chennai,Chinese,2026-07-31,390,52,5,UPI,Delivered
+1379,154,Food Palace,Bengaluru,Chinese,2026-10-20,1019,52,5,UPI,Delivered
+1380,144,Spice Hub,Delhi,South Indian,2026-08-22,391,75,4,Cash,Delivered
+1381,86,Burger House,Chennai,Fast Food,2026-08-27,855,58,1,UPI,Delivered
+1382,185,Food Palace,Bengaluru,South Indian,2026-08-11,1406,58,3,Credit Card,Delivered
+1383,285,Burger House,Mumbai,South Indian,2026-04-29,476,88,1,UPI,Delivered
+1384,220,Spice Hub,Mumbai,Chinese,2026-11-09,1279,76,3,Cash,Delivered
+1385,69,Burger House,Pune,South Indian,2026-09-21,607,20,2,Credit Card,Delivered
+1386,47,Pizza Point,Bengaluru,Chinese,2026-07-26,627,31,2,Credit Card,Delivered
+1387,94,South Meals,Mumbai,Indian,2026-04-05,1478,65,5,Debit Card,Delivered
+1388,238,Food Palace,Delhi,Fast Food,2026-08-10,658,52,2,UPI,Delivered
+1389,204,South Meals,Bengaluru,South Indian,2026-10-03,1310,38,5,Cash,Delivered
+1390,218,Burger House,Delhi,Chinese,2026-08-19,1154,65,1,Debit Card,Delivered
+1391,39,Food Palace,Delhi,Italian,2026-11-05,359,24,2,Debit Card,Delivered
+1392,100,Burger House,Mumbai,South Indian,2026-04-29,520,86,1,UPI,Delivered
+1393,289,Pizza Point,Bengaluru,Indian,2026-09-25,403,35,1,UPI,Delivered
+1394,254,Spice Hub,Chennai,Indian,2026-09-30,1041,84,2,Cash,Cancelled
+1395,222,Food Palace,Mumbai,Italian,2026-03-05,1162,71,1,Debit Card,Delivered
+1396,23,Pizza Point,Mumbai,Chinese,2026-10-25,641,53,2,Cash,Delivered
+1397,250,Pizza Point,Bengaluru,South Indian,2026-01-11,1401,47,2,Debit Card,Delivered
+1398,10,Food Palace,Bengaluru,Chinese,2026-04-08,1326,73,2,Debit Card,Delivered
+1399,246,Burger House,Delhi,Indian,2026-03-12,1189,32,3,Debit Card,Delivered
+1400,100,Pizza Point,Bengaluru,Chinese,2026-02-27,207,70,1,UPI,Delivered
+1401,290,South Meals,Delhi,Indian,2026-10-17,367,71,4,Debit Card,Delivered
+1402,180,Pizza Point,Mumbai,Chinese,2026-09-08,321,90,2,Debit Card,Delivered
+1403,223,Burger House,Pune,Italian,2026-10-03,1213,62,1,Debit Card,Delivered
+1404,250,Burger House,Chennai,Fast Food,2026-02-19,792,56,5,Credit Card,Delivered
+1405,147,South Meals,Mumbai,Italian,2026-08-04,354,41,2,UPI,Delivered
+1406,96,Pizza Point,Bengaluru,Italian,2026-02-21,352,88,2,Credit Card,Delivered
+1407,257,Burger House,Chennai,Fast Food,2026-09-28,356,66,4,UPI,Delivered
+1408,4,Food Palace,Pune,Fast Food,2026-03-25,482,56,3,Cash,Delivered
+1409,16,Spice Hub,Pune,South Indian,2026-10-20,541,46,3,Credit Card,Delivered
+1410,280,Spice Hub,Delhi,South Indian,2026-05-06,698,40,2,Cash,Delivered
+1411,247,Spice Hub,Chennai,Italian,2026-10-23,1213,39,1,Debit Card,Cancelled
+1412,258,Pizza Point,Delhi,Italian,2026-03-13,489,89,5,Cash,Delivered
+1413,160,South Meals,Mumbai,Indian,2026-10-23,681,37,5,Cash,Delivered
+1414,152,Burger House,Chennai,Indian,2026-08-24,1167,71,1,Cash,Delivered
+1415,178,Food Palace,Mumbai,South Indian,2026-02-25,697,66,2,Cash,Delivered
+1416,163,Food Palace,Delhi,South Indian,2026-04-20,118,45,5,UPI,Delivered
+1417,33,Pizza Point,Chennai,Indian,2026-07-11,1224,78,3,Credit Card,Delivered
+1418,179,Spice Hub,Delhi,Indian,2026-04-03,706,85,1,UPI,Cancelled
+1419,101,Pizza Point,Chennai,Chinese,2026-02-25,1480,47,4,UPI,Delivered
+1420,268,South Meals,Delhi,Chinese,2026-03-01,132,16,2,UPI,Delivered
+1421,65,South Meals,Pune,Indian,2026-05-18,1352,32,1,Cash,Delivered
+1422,168,Burger House,Delhi,Chinese,2026-02-08,961,61,5,UPI,Delivered
+1423,43,Burger House,Pune,Fast Food,2026-01-28,254,47,2,Credit Card,Delivered
+1424,44,South Meals,Delhi,South Indian,2026-02-18,1004,49,3,UPI,Delivered
+1425,285,South Meals,Chennai,South Indian,2026-05-05,1369,65,2,Debit Card,Delivered
+1426,12,South Meals,Chennai,Indian,2026-01-13,504,32,2,Cash,Delivered
+1427,95,Pizza Point,Chennai,Italian,2026-02-05,943,86,3,Debit Card,Delivered
+1428,253,South Meals,Bengaluru,Indian,2026-04-11,1284,44,3,Credit Card,Cancelled
+1429,242,Food Palace,Mumbai,Chinese,2026-10-09,846,58,2,Credit Card,Delivered
+1430,35,Spice Hub,Chennai,Italian,2026-03-27,1240,67,3,Credit Card,Delivered
+1431,215,South Meals,Pune,Chinese,2026-01-04,370,24,1,Credit Card,Delivered
+1432,90,Spice Hub,Chennai,Fast Food,2026-08-11,869,66,3,UPI,Delivered
+1433,264,Pizza Point,Bengaluru,Chinese,2026-06-15,271,63,3,Cash,Cancelled
+1434,93,Spice Hub,Pune,Fast Food,2026-10-05,373,25,2,Credit Card,Delivered
+1435,90,Pizza Point,Bengaluru,Fast Food,2026-05-10,358,80,1,Debit Card,Delivered
+1436,115,Food Palace,Pune,Chinese,2026-01-31,1258,72,4,Credit Card,Delivered
+1437,105,Pizza Point,Delhi,Chinese,2026-01-11,521,50,4,Cash,Delivered
+1438,196,Pizza Point,Mumbai,Fast Food,2026-10-29,1309,47,5,Debit Card,Cancelled
+1439,114,Burger House,Mumbai,Italian,2026-04-06,463,61,3,Debit Card,Delivered
+1440,75,South Meals,Bengaluru,Fast Food,2026-07-09,477,27,3,Debit Card,Delivered
+1441,217,South Meals,Mumbai,South Indian,2026-07-11,679,54,1,UPI,Delivered
+1442,277,Food Palace,Bengaluru,Fast Food,2026-09-23,990,82,4,Credit Card,Cancelled
+1443,249,Food Palace,Bengaluru,Italian,2026-05-08,821,56,5,UPI,Delivered
+1444,164,South Meals,Bengaluru,South Indian,2026-08-26,1319,33,1,Debit Card,Delivered
+1445,192,Burger House,Mumbai,Indian,2026-04-22,980,33,3,UPI,Delivered
+1446,227,South Meals,Bengaluru,Indian,2026-11-12,1221,72,4,UPI,Delivered
+1447,177,Burger House,Mumbai,Italian,2026-05-25,704,37,5,UPI,Delivered
+1448,99,Food Palace,Bengaluru,Fast Food,2026-03-06,121,68,2,Credit Card,Delivered
+1449,36,Spice Hub,Chennai,Chinese,2026-09-04,1295,79,4,Debit Card,Delivered
+1450,96,Food Palace,Bengaluru,Italian,2026-08-11,482,26,5,Debit Card,Delivered
+1451,152,Food Palace,Pune,South Indian,2026-11-09,233,38,1,Credit Card,Delivered
+1452,151,Pizza Point,Bengaluru,South Indian,2026-04-16,1148,48,2,UPI,Delivered
+1453,190,Pizza Point,Delhi,Indian,2026-06-30,602,67,5,UPI,Delivered
+1454,224,Pizza Point,Bengaluru,South Indian,2026-07-03,1308,22,5,Cash,Delivered
+1455,37,Pizza Point,Pune,Italian,2026-08-14,1208,32,3,Cash,Cancelled
+1456,268,Burger House,Pune,South Indian,2026-09-22,243,71,4,Cash,Delivered
+1457,183,South Meals,Mumbai,Italian,2026-10-05,323,19,3,Credit Card,Delivered
+1458,13,Spice Hub,Chennai,Chinese,2026-03-30,319,40,2,Debit Card,Delivered
+1459,279,Food Palace,Bengaluru,Indian,2026-06-25,278,44,5,Cash,Delivered
+1460,217,Burger House,Mumbai,South Indian,2026-01-18,532,68,3,Debit Card,Delivered
+1461,286,Spice Hub,Chennai,Italian,2026-04-16,364,27,4,Debit Card,Delivered
+1462,273,Burger House,Bengaluru,Fast Food,2026-09-28,1053,43,2,Debit Card,Delivered
+1463,62,Burger House,Delhi,Indian,2026-11-15,528,17,1,Credit Card,Cancelled
+1464,84,Food Palace,Bengaluru,Chinese,2026-06-16,515,72,3,Credit Card,Delivered
+1465,217,South Meals,Pune,Italian,2026-01-13,826,90,2,Credit Card,Delivered
+1466,187,Pizza Point,Pune,Chinese,2026-02-01,296,16,1,Credit Card,Delivered
+1467,19,South Meals,Delhi,Chinese,2026-02-09,1176,89,3,Cash,Delivered
+1468,177,Food Palace,Mumbai,South Indian,2026-05-28,579,42,2,UPI,Delivered
+1469,100,Food Palace,Chennai,South Indian,2026-08-06,1453,90,2,UPI,Delivered
+1470,233,Food Palace,Bengaluru,Italian,2026-08-07,1374,16,3,UPI,Delivered
+1471,76,Spice Hub,Pune,Fast Food,2026-03-23,989,21,2,Cash,Delivered
+1472,265,South Meals,Mumbai,Italian,2026-11-29,1024,40,5,UPI,Cancelled
+1473,284,South Meals,Delhi,Fast Food,2026-07-27,222,90,3,Cash,Delivered
+1474,206,Burger House,Pune,Chinese,2026-07-20,1462,30,2,Cash,Delivered
+1475,223,Burger House,Delhi,Indian,2026-11-28,877,37,1,Cash,Delivered
+1476,52,Burger House,Bengaluru,Italian,2026-02-07,447,54,1,UPI,Delivered
+1477,144,Food Palace,Chennai,Italian,2026-07-30,128,74,5,Debit Card,Delivered
+1478,69,South Meals,Pune,Fast Food,2026-11-23,1074,87,3,UPI,Delivered
+1479,99,Food Palace,Pune,Chinese,2026-09-06,134,46,2,UPI,Cancelled
+1480,25,Spice Hub,Bengaluru,Chinese,2026-08-15,722,29,2,Credit Card,Cancelled
+1481,53,Burger House,Mumbai,Fast Food,2026-02-17,1417,27,1,Cash,Delivered
+1482,151,Food Palace,Chennai,Chinese,2026-01-18,688,19,5,Debit Card,Delivered
+1483,144,Food Palace,Pune,South Indian,2026-10-22,1472,89,1,Credit Card,Delivered
+1484,57,Spice Hub,Chennai,Indian,2026-07-15,1270,88,1,Debit Card,Delivered
+1485,39,Pizza Point,Pune,Italian,2026-07-06,1190,66,5,Debit Card,Delivered
+1486,109,South Meals,Chennai,Indian,2026-08-12,1003,55,3,Cash,Delivered
+1487,181,Pizza Point,Delhi,Italian,2026-11-14,619,67,2,UPI,Delivered
+1488,42,Burger House,Pune,South Indian,2026-08-17,221,64,3,Cash,Delivered
+1489,186,Food Palace,Chennai,Chinese,2026-03-18,439,29,4,Cash,Delivered
+1490,223,Spice Hub,Mumbai,Fast Food,2026-07-07,274,21,4,Credit Card,Delivered
+1491,122,Spice Hub,Delhi,South Indian,2026-09-27,696,54,4,Cash,Delivered
+1492,133,South Meals,Delhi,Indian,2026-04-05,550,42,5,UPI,Cancelled
+1493,163,Pizza Point,Mumbai,Fast Food,2026-11-06,656,46,1,Debit Card,Delivered
+1494,215,South Meals,Chennai,Chinese,2026-05-12,1259,29,3,Cash,Delivered
+1495,221,Food Palace,Bengaluru,South Indian,2026-02-08,1139,84,2,Debit Card,Delivered
+1496,235,South Meals,Mumbai,Fast Food,2026-03-13,1456,79,4,Cash,Delivered
+1497,146,Spice Hub,Chennai,South Indian,2026-10-08,1318,18,3,Debit Card,Delivered
+1498,239,Spice Hub,Mumbai,South Indian,2026-11-29,108,25,4,Cash,Delivered
+1499,76,Burger House,Mumbai,Chinese,2026-06-09,433,40,4,Credit Card,Delivered
+1500,9,Burger House,Pune,Italian,2026-07-06,1456,75,2,Debit Card,Delivered
+1501,74,Food Palace,Chennai,Fast Food,2026-07-10,1116,51,5,Cash,Delivered
+1502,253,Pizza Point,Bengaluru,Chinese,2026-04-30,426,37,1,Cash,Delivered
+1503,230,South Meals,Pune,South Indian,2026-08-08,114,54,5,Credit Card,Delivered
+1504,7,Food Palace,Mumbai,Chinese,2026-02-22,938,37,3,Credit Card,Delivered
+1505,174,Burger House,Mumbai,Italian,2026-08-10,325,30,5,Credit Card,Cancelled
+1506,141,South Meals,Mumbai,Fast Food,2026-05-11,212,75,3,Debit Card,Delivered
+1507,168,Burger House,Chennai,Italian,2026-08-25,100,82,3,Debit Card,Delivered
+1508,170,South Meals,Chennai,Indian,2026-09-03,365,45,1,Credit Card,Delivered
+1509,283,Pizza Point,Pune,Fast Food,2026-08-14,1331,67,2,UPI,Delivered
+1510,122,Food Palace,Bengaluru,Italian,2026-07-27,1051,39,1,UPI,Cancelled
+1511,194,South Meals,Pune,South Indian,2026-04-06,1492,58,5,Cash,Delivered
+1512,5,Spice Hub,Delhi,Fast Food,2026-07-19,405,26,3,UPI,Delivered
+1513,29,Spice Hub,Mumbai,Fast Food,2026-09-04,111,23,4,Cash,Delivered
+1514,165,South Meals,Mumbai,Chinese,2026-03-13,1468,26,4,Debit Card,Delivered
+1515,136,South Meals,Mumbai,South Indian,2026-11-14,1491,83,3,Debit Card,Delivered
+1516,145,South Meals,Pune,Indian,2026-07-04,1036,68,1,UPI,Delivered
+1517,217,Spice Hub,Pune,Italian,2026-01-06,519,68,2,Debit Card,Delivered
+1518,132,Spice Hub,Mumbai,Chinese,2026-07-25,988,42,1,Credit Card,Delivered
+1519,292,South Meals,Pune,Italian,2026-02-01,270,70,3,Credit Card,Delivered
+1520,70,Burger House,Chennai,Indian,2026-04-09,233,83,3,UPI,Delivered
+1521,252,Burger House,Chennai,Indian,2026-09-13,1064,72,2,UPI,Delivered
+1522,275,Pizza Point,Pune,Fast Food,2026-07-06,1148,89,5,Cash,Delivered
+1523,182,Food Palace,Mumbai,Indian,2026-03-17,1313,56,5,Debit Card,Delivered
+1524,167,Burger House,Pune,Italian,2026-06-26,1264,52,2,Cash,Delivered
+1525,91,Spice Hub,Pune,South Indian,2026-11-11,757,82,5,Cash,Delivered
+1526,202,Burger House,Pune,South Indian,2026-10-14,1438,67,4,Credit Card,Delivered
+1527,19,Pizza Point,Delhi,Fast Food,2026-09-12,1442,47,5,Credit Card,Delivered
+1528,39,Pizza Point,Chennai,Italian,2026-11-21,1215,85,5,Credit Card,Delivered
+1529,126,Food Palace,Bengaluru,Italian,2026-07-09,278,70,5,Credit Card,Delivered
+1530,173,Burger House,Bengaluru,Indian,2026-11-04,1179,86,4,Cash,Cancelled
+1531,141,Spice Hub,Delhi,Italian,2026-05-07,1278,65,5,Credit Card,Delivered
+1532,242,Spice Hub,Pune,Chinese,2026-10-14,210,88,4,Debit Card,Delivered
+1533,220,South Meals,Delhi,Indian,2026-09-11,236,57,2,Credit Card,Delivered
+1534,126,Spice Hub,Delhi,Chinese,2026-08-01,331,29,1,Credit Card,Delivered
+1535,58,Food Palace,Mumbai,Fast Food,2026-09-07,1091,52,2,Credit Card,Delivered
+1536,148,Food Palace,Chennai,South Indian,2026-03-25,567,29,1,UPI,Delivered
+1537,1,Spice Hub,Bengaluru,Fast Food,2026-01-13,831,19,2,Debit Card,Delivered
+1538,190,Spice Hub,Pune,South Indian,2026-02-14,580,68,1,Debit Card,Delivered
+1539,191,South Meals,Bengaluru,Fast Food,2026-05-07,1191,65,1,Cash,Delivered
+1540,117,Spice Hub,Bengaluru,Italian,2026-04-24,913,24,3,Cash,Delivered
+1541,134,South Meals,Chennai,Chinese,2026-10-03,1372,26,1,Credit Card,Delivered
+1542,58,South Meals,Bengaluru,South Indian,2026-07-24,1093,18,1,UPI,Delivered
+1543,44,Spice Hub,Bengaluru,Indian,2026-09-30,422,32,3,Cash,Delivered
+1544,173,Pizza Point,Delhi,Chinese,2026-02-27,1021,50,5,Cash,Delivered
+1545,160,Pizza Point,Chennai,Indian,2026-11-24,1003,39,5,Credit Card,Delivered
+1546,173,South Meals,Mumbai,Chinese,2026-08-07,705,90,3,Credit Card,Delivered
+1547,149,Spice Hub,Pune,Chinese,2026-04-19,528,50,4,Cash,Delivered
+1548,80,Pizza Point,Bengaluru,Fast Food,2026-10-06,1392,81,1,Cash,Delivered
+1549,213,Spice Hub,Pune,South Indian,2026-06-23,247,23,1,Debit Card,Delivered
+1550,203,Spice Hub,Mumbai,South Indian,2026-11-24,1241,75,3,UPI,Delivered
+1551,252,Spice Hub,Pune,Chinese,2026-09-21,949,67,3,Debit Card,Delivered
+1552,229,Burger House,Mumbai,Italian,2026-11-11,466,32,4,Cash,Delivered
+1553,164,Spice Hub,Delhi,Italian,2026-04-21,949,57,5,Debit Card,Delivered
+1554,227,Burger House,Bengaluru,Indian,2026-07-06,1189,49,2,Debit Card,Delivered
+1555,147,South Meals,Mumbai,Indian,2026-09-26,912,77,5,Cash,Delivered
+1556,20,Pizza Point,Pune,Fast Food,2026-08-17,1493,18,1,Credit Card,Delivered
+1557,47,Pizza Point,Bengaluru,Chinese,2026-06-05,274,55,3,Cash,Delivered
+1558,233,Pizza Point,Delhi,Indian,2026-07-08,687,59,4,Credit Card,Delivered
+1559,14,Pizza Point,Bengaluru,Indian,2026-09-29,594,64,5,Cash,Delivered
+1560,143,Pizza Point,Mumbai,Chinese,2026-01-02,1072,42,4,Cash,Delivered
+1561,1,Pizza Point,Delhi,Fast Food,2026-09-03,1237,56,5,Cash,Delivered
+1562,54,Pizza Point,Pune,Indian,2026-07-29,1234,90,1,UPI,Delivered
+1563,259,South Meals,Delhi,Fast Food,2026-10-13,1270,83,2,Credit Card,Delivered
+1564,144,Spice Hub,Delhi,South Indian,2026-01-13,134,15,4,UPI,Delivered
+1565,12,Food Palace,Chennai,Fast Food,2026-04-06,1098,53,4,Cash,Delivered
+1566,224,Burger House,Delhi,Italian,2026-08-09,1432,31,2,Debit Card,Delivered
+1567,272,Food Palace,Delhi,Italian,2026-08-26,637,49,4,UPI,Delivered
+1568,156,Food Palace,Bengaluru,Fast Food,2026-04-04,849,60,4,Credit Card,Delivered
+1569,8,Spice Hub,Pune,Italian,2026-09-26,1137,56,5,Cash,Delivered
+1570,122,Spice Hub,Bengaluru,South Indian,2026-06-20,473,53,5,UPI,Delivered
+1571,164,Spice Hub,Bengaluru,Chinese,2026-04-04,656,63,2,Debit Card,Delivered
+1572,90,Pizza Point,Mumbai,Italian,2026-05-29,332,76,1,UPI,Delivered
+1573,136,South Meals,Bengaluru,Italian,2026-04-22,804,52,4,Credit Card,Delivered
+1574,186,Pizza Point,Chennai,Fast Food,2026-02-24,662,37,1,UPI,Delivered
+1575,178,South Meals,Chennai,South Indian,2026-04-26,1038,36,2,Debit Card,Delivered
+1576,28,South Meals,Mumbai,Chinese,2026-05-23,986,18,2,Debit Card,Delivered
+1577,220,Food Palace,Pune,Fast Food,2026-07-20,825,63,5,Credit Card,Delivered
+1578,41,Food Palace,Pune,Fast Food,2026-06-29,1398,73,4,Debit Card,Cancelled
+1579,228,South Meals,Bengaluru,South Indian,2026-07-21,175,87,3,Cash,Delivered
+1580,192,South Meals,Bengaluru,Chinese,2026-02-22,538,82,2,Debit Card,Delivered
+1581,145,Pizza Point,Bengaluru,South Indian,2026-06-29,798,85,4,Cash,Delivered
+1582,201,Pizza Point,Pune,Chinese,2026-11-09,1412,16,1,UPI,Delivered
+1583,212,Food Palace,Delhi,South Indian,2026-11-04,1014,63,5,Cash,Delivered
+1584,220,Spice Hub,Chennai,Fast Food,2026-05-17,990,45,1,Cash,Delivered
+1585,240,South Meals,Delhi,Fast Food,2026-07-01,791,54,2,UPI,Cancelled
+1586,46,Pizza Point,Delhi,Indian,2026-01-01,352,62,2,Debit Card,Delivered
+1587,35,Food Palace,Pune,Italian,2026-02-13,1249,65,1,Cash,Delivered
+1588,253,Pizza Point,Delhi,South Indian,2026-08-15,1300,57,2,Debit Card,Delivered
+1589,82,South Meals,Mumbai,Indian,2026-11-27,1160,69,4,UPI,Delivered
+1590,256,South Meals,Bengaluru,Italian,2026-04-08,509,63,2,Credit Card,Delivered
+1591,197,Burger House,Mumbai,South Indian,2026-07-27,226,71,5,Debit Card,Delivered
+1592,10,Spice Hub,Chennai,Chinese,2026-09-22,1291,29,4,Debit Card,Delivered
+1593,286,Burger House,Bengaluru,Italian,2026-10-15,691,41,3,Credit Card,Delivered
+1594,242,Food Palace,Delhi,Fast Food,2026-09-28,393,82,2,Credit Card,Delivered
+1595,251,Pizza Point,Chennai,Indian,2026-05-20,1466,78,2,UPI,Delivered
+1596,5,Food Palace,Bengaluru,Italian,2026-08-25,1119,44,5,Debit Card,Delivered
+1597,119,South Meals,Delhi,Italian,2026-03-13,409,50,5,Debit Card,Delivered
+1598,289,Burger House,Mumbai,Fast Food,2026-06-04,761,81,1,UPI,Delivered
+1599,65,Burger House,Bengaluru,South Indian,2026-07-09,627,63,1,Debit Card,Delivered
+1600,146,Burger House,Delhi,Chinese,2026-09-25,639,90,1,Cash,Delivered
+1601,224,Food Palace,Mumbai,Fast Food,2026-11-17,518,69,5,Cash,Delivered
+1602,239,South Meals,Chennai,Chinese,2026-04-17,543,70,1,Cash,Delivered
+1603,177,Pizza Point,Chennai,South Indian,2026-08-20,784,82,1,Debit Card,Delivered
+1604,267,Pizza Point,Chennai,Italian,2026-02-11,939,58,3,Cash,Delivered
+1605,282,Food Palace,Chennai,Chinese,2026-07-09,335,45,1,Cash,Delivered
+1606,63,Burger House,Pune,Indian,2026-05-19,313,72,2,UPI,Delivered
+1607,217,Spice Hub,Bengaluru,Indian,2026-04-13,184,67,5,UPI,Delivered
+1608,283,Food Palace,Bengaluru,Fast Food,2026-06-20,893,37,4,Credit Card,Delivered
+1609,177,Food Palace,Pune,South Indian,2026-09-30,184,42,3,Credit Card,Delivered
+1610,98,South Meals,Delhi,Fast Food,2026-08-09,164,30,5,Credit Card,Cancelled
+1611,105,Pizza Point,Delhi,Fast Food,2026-08-01,762,51,5,Credit Card,Delivered
+1612,99,Food Palace,Chennai,Fast Food,2026-02-25,726,35,2,UPI,Delivered
+1613,6,Food Palace,Mumbai,Indian,2026-04-12,163,31,1,UPI,Delivered
+1614,197,Burger House,Delhi,Indian,2026-07-11,1466,51,2,UPI,Delivered
+1615,133,Burger House,Mumbai,Fast Food,2026-11-06,1038,33,1,Cash,Delivered
+1616,259,Spice Hub,Bengaluru,Indian,2026-07-19,1018,44,1,Cash,Delivered
+1617,23,South Meals,Mumbai,South Indian,2026-08-21,1475,59,5,Credit Card,Delivered
+1618,53,Spice Hub,Bengaluru,Fast Food,2026-08-15,1281,32,1,Cash,Delivered
+1619,165,Burger House,Pune,Indian,2026-05-19,590,76,3,Debit Card,Delivered
+1620,202,Pizza Point,Pune,Chinese,2026-11-01,1348,50,3,UPI,Delivered
+1621,83,Burger House,Chennai,Fast Food,2026-05-29,412,66,3,Credit Card,Delivered
+1622,145,South Meals,Delhi,Fast Food,2026-04-25,714,33,5,Credit Card,Delivered
+1623,85,Burger House,Chennai,South Indian,2026-03-04,1018,58,2,Debit Card,Delivered
+1624,78,South Meals,Bengaluru,Italian,2026-04-14,912,21,4,Cash,Delivered
+1625,1,South Meals,Chennai,Italian,2026-06-05,1039,58,1,Credit Card,Delivered
+1626,51,South Meals,Mumbai,South Indian,2026-09-30,1211,82,4,Cash,Delivered
+1627,173,South Meals,Bengaluru,South Indian,2026-01-06,1426,48,2,Cash,Delivered
+1628,205,South Meals,Pune,South Indian,2026-05-27,779,80,2,Debit Card,Cancelled
+1629,260,Pizza Point,Delhi,Italian,2026-07-03,534,83,5,Credit Card,Delivered
+1630,288,Spice Hub,Bengaluru,South Indian,2026-01-28,781,69,3,Cash,Delivered
+1631,34,Food Palace,Bengaluru,Indian,2026-02-07,1258,24,3,Cash,Delivered
+1632,95,Spice Hub,Mumbai,Fast Food,2026-04-29,1173,56,2,Debit Card,Cancelled
+1633,72,South Meals,Delhi,Fast Food,2026-10-20,439,55,5,Debit Card,Delivered
+1634,39,Pizza Point,Pune,Chinese,2026-09-01,446,83,5,Cash,Cancelled
+1635,154,Burger House,Bengaluru,Chinese,2026-03-09,745,24,1,Debit Card,Delivered
+1636,250,Pizza Point,Bengaluru,Fast Food,2026-08-02,1470,24,3,Cash,Delivered
+1637,162,South Meals,Mumbai,Indian,2026-08-06,748,74,2,Credit Card,Delivered
+1638,118,Pizza Point,Chennai,Italian,2026-06-26,344,65,4,UPI,Delivered
+1639,259,Pizza Point,Pune,Italian,2026-10-26,208,35,3,Debit Card,Delivered
+1640,268,South Meals,Delhi,Indian,2026-06-13,632,22,1,UPI,Delivered
+1641,54,Pizza Point,Bengaluru,Italian,2026-02-27,1213,79,5,Cash,Delivered
+1642,236,Food Palace,Bengaluru,South Indian,2026-09-26,395,44,2,Cash,Delivered
+1643,222,Food Palace,Pune,Fast Food,2026-11-04,211,63,3,Cash,Delivered
+1644,251,Pizza Point,Chennai,Fast Food,2026-02-27,1300,23,4,UPI,Delivered
+1645,112,Burger House,Bengaluru,Indian,2026-10-15,442,31,1,Cash,Delivered
+1646,255,South Meals,Pune,Italian,2026-04-15,200,83,1,Debit Card,Delivered
+1647,207,Food Palace,Mumbai,Chinese,2026-08-16,728,72,3,Credit Card,Delivered
+1648,229,Burger House,Chennai,Chinese,2026-09-04,127,71,4,Credit Card,Delivered
+1649,66,Pizza Point,Delhi,Italian,2026-07-07,1036,76,1,Debit Card,Delivered
+1650,75,Burger House,Bengaluru,Chinese,2026-03-24,157,66,2,Credit Card,Delivered
+1651,103,Spice Hub,Pune,Indian,2026-07-05,396,75,1,UPI,Delivered
+1652,192,Food Palace,Mumbai,Indian,2026-09-09,233,54,4,Cash,Delivered
+1653,252,Pizza Point,Delhi,Italian,2026-08-26,1454,52,5,Cash,Delivered
+1654,226,South Meals,Pune,Chinese,2026-07-03,348,57,5,Cash,Delivered
+1655,294,Pizza Point,Pune,Indian,2026-10-11,1120,77,3,UPI,Delivered
+1656,98,South Meals,Delhi,Indian,2026-07-29,649,33,4,UPI,Delivered
+1657,286,Pizza Point,Mumbai,South Indian,2026-10-31,1001,64,1,UPI,Delivered
+1658,249,Burger House,Mumbai,South Indian,2026-10-23,1198,47,1,Debit Card,Delivered
+1659,166,Burger House,Chennai,Indian,2026-04-07,933,27,5,UPI,Delivered
+1660,30,Burger House,Bengaluru,Italian,2026-07-27,1291,76,5,Credit Card,Delivered
+1661,247,Spice Hub,Delhi,Fast Food,2026-05-17,870,57,2,Debit Card,Delivered
+1662,106,South Meals,Delhi,Fast Food,2026-07-03,1478,63,5,Debit Card,Delivered
+1663,51,Burger House,Delhi,Indian,2026-03-17,1348,50,2,Debit Card,Delivered
+1664,81,Spice Hub,Mumbai,Indian,2026-10-14,245,24,1,UPI,Delivered
+1665,133,South Meals,Bengaluru,Indian,2026-05-22,1364,20,2,Debit Card,Delivered
+1666,285,Pizza Point,Chennai,Italian,2026-08-25,992,71,2,UPI,Cancelled
+1667,138,Spice Hub,Pune,South Indian,2026-01-25,443,15,3,UPI,Delivered
+1668,184,Food Palace,Pune,Indian,2026-10-17,1158,85,5,Debit Card,Delivered
+1669,273,Spice Hub,Delhi,Indian,2026-03-08,801,72,2,Cash,Delivered
+1670,69,Spice Hub,Bengaluru,Chinese,2026-09-07,100,35,1,Cash,Delivered
+1671,34,South Meals,Mumbai,Italian,2026-04-28,252,70,4,Debit Card,Delivered
+1672,262,Pizza Point,Bengaluru,Indian,2026-03-14,528,34,2,Cash,Delivered
+1673,53,Food Palace,Bengaluru,Chinese,2026-10-09,607,68,5,Credit Card,Cancelled
+1674,205,Burger House,Mumbai,Fast Food,2026-01-10,1249,39,3,Credit Card,Delivered
+1675,126,Burger House,Delhi,Indian,2026-07-30,590,42,1,UPI,Delivered
+1676,235,Spice Hub,Bengaluru,Indian,2026-11-19,444,19,3,Cash,Delivered
+1677,43,South Meals,Pune,Chinese,2026-06-01,320,35,4,Credit Card,Delivered
+1678,240,South Meals,Mumbai,Italian,2026-01-05,822,32,2,Debit Card,Delivered
+1679,111,Burger House,Chennai,Indian,2026-07-14,1148,61,2,Cash,Delivered
+1680,249,Food Palace,Delhi,Fast Food,2026-10-10,627,84,5,Credit Card,Delivered
+1681,151,Pizza Point,Mumbai,Indian,2026-04-23,1305,71,2,Credit Card,Delivered
+1682,183,Food Palace,Chennai,Fast Food,2026-09-28,940,33,1,Debit Card,Delivered
+1683,95,Pizza Point,Chennai,South Indian,2026-06-12,1165,79,4,UPI,Delivered
+1684,8,Burger House,Bengaluru,South Indian,2026-04-15,580,17,3,Debit Card,Delivered
+1685,184,Pizza Point,Bengaluru,Fast Food,2026-06-30,1029,56,4,UPI,Delivered
+1686,281,South Meals,Bengaluru,Italian,2026-02-13,971,35,2,Credit Card,Delivered
+1687,195,Spice Hub,Mumbai,Indian,2026-10-09,444,54,3,UPI,Delivered
+1688,195,Spice Hub,Mumbai,Indian,2026-06-24,144,81,5,Credit Card,Delivered
+1689,155,Burger House,Delhi,South Indian,2026-06-11,120,39,4,Credit Card,Cancelled
+1690,93,South Meals,Bengaluru,Fast Food,2026-05-20,1193,69,3,Cash,Delivered
+1691,160,Food Palace,Chennai,Indian,2026-05-12,972,66,3,UPI,Delivered
+1692,61,South Meals,Pune,Indian,2026-03-28,147,58,3,UPI,Delivered
+1693,122,Spice Hub,Delhi,Italian,2026-06-25,650,70,1,UPI,Delivered
+1694,51,Spice Hub,Mumbai,Chinese,2026-07-02,386,69,4,Debit Card,Delivered
+1695,277,South Meals,Delhi,South Indian,2026-05-09,1101,84,3,Cash,Delivered
+1696,5,South Meals,Delhi,South Indian,2026-09-03,1133,87,4,Cash,Delivered
+1697,92,Spice Hub,Delhi,Chinese,2026-03-30,641,80,3,Cash,Delivered
+1698,170,Food Palace,Delhi,Indian,2026-03-07,855,33,5,Debit Card,Delivered
+1699,22,Burger House,Pune,Italian,2026-06-07,373,21,5,UPI,Delivered
+1700,1,Burger House,Bengaluru,Italian,2026-05-29,1055,77,5,UPI,Delivered
+1701,133,South Meals,Chennai,South Indian,2026-04-26,699,56,2,UPI,Cancelled
+1702,233,Burger House,Delhi,Italian,2026-08-02,480,56,3,Cash,Delivered
+1703,12,Spice Hub,Delhi,Chinese,2026-10-21,1452,73,2,Cash,Delivered
+1704,46,Spice Hub,Delhi,Indian,2026-09-10,578,34,4,Credit Card,Delivered
+1705,34,South Meals,Bengaluru,Chinese,2026-05-23,114,87,2,Debit Card,Delivered
+1706,78,South Meals,Mumbai,Fast Food,2026-09-07,615,31,4,Debit Card,Delivered
+1707,218,South Meals,Mumbai,South Indian,2026-10-29,290,41,4,Cash,Delivered
+1708,73,Food Palace,Pune,Italian,2026-01-25,1291,61,4,Credit Card,Delivered
+1709,282,Burger House,Mumbai,Fast Food,2026-10-04,720,16,2,UPI,Delivered
+1710,249,South Meals,Delhi,Italian,2026-03-11,1260,77,3,Cash,Delivered
+1711,47,Pizza Point,Delhi,Indian,2026-04-23,253,76,2,Debit Card,Delivered
+1712,121,Pizza Point,Delhi,Indian,2026-04-22,1332,33,3,Debit Card,Delivered
+1713,214,Spice Hub,Pune,Indian,2026-10-30,371,31,3,Debit Card,Delivered
+1714,239,Burger House,Delhi,Italian,2026-04-01,242,83,4,UPI,Delivered
+1715,56,South Meals,Mumbai,Fast Food,2026-01-18,1192,53,2,Debit Card,Delivered
+1716,107,Pizza Point,Bengaluru,Indian,2026-05-29,346,85,3,UPI,Delivered
+1717,48,Burger House,Bengaluru,Fast Food,2026-08-15,1384,53,5,UPI,Delivered
+1718,61,Spice Hub,Chennai,Italian,2026-08-02,887,50,3,UPI,Cancelled
+1719,26,Food Palace,Mumbai,Fast Food,2026-05-31,178,54,5,Cash,Delivered
+1720,292,Burger House,Delhi,Italian,2026-07-11,722,59,2,UPI,Delivered
+1721,257,Burger House,Bengaluru,Italian,2026-02-09,624,18,2,Credit Card,Cancelled
+1722,8,Food Palace,Mumbai,South Indian,2026-08-30,871,39,2,Debit Card,Delivered
+1723,113,Burger House,Bengaluru,Italian,2026-05-18,1037,83,3,Cash,Delivered
+1724,253,Spice Hub,Delhi,Italian,2026-06-29,1453,44,1,Debit Card,Delivered
+1725,180,Spice Hub,Bengaluru,Chinese,2026-07-19,1312,90,3,UPI,Delivered
+1726,207,Food Palace,Chennai,Indian,2026-07-22,1218,82,3,Cash,Cancelled
+1727,127,South Meals,Chennai,South Indian,2026-03-02,716,43,4,Credit Card,Delivered
+1728,56,Pizza Point,Bengaluru,South Indian,2026-07-11,1131,87,4,UPI,Delivered
+1729,214,South Meals,Mumbai,South Indian,2026-01-05,166,82,3,Debit Card,Delivered
+1730,14,Burger House,Mumbai,Chinese,2026-08-25,290,65,5,Credit Card,Delivered
+1731,28,Pizza Point,Mumbai,Italian,2026-06-30,1489,38,4,UPI,Delivered
+1732,78,Food Palace,Bengaluru,Indian,2026-11-07,867,28,3,Credit Card,Delivered
+1733,216,Food Palace,Mumbai,Fast Food,2026-02-06,620,83,1,UPI,Delivered
+1734,154,Pizza Point,Delhi,Italian,2026-02-25,1089,32,5,Cash,Delivered
+1735,14,Spice Hub,Chennai,Chinese,2026-08-25,1240,56,2,UPI,Cancelled
+1736,187,Pizza Point,Delhi,Italian,2026-07-16,366,71,3,Cash,Delivered
+1737,7,Burger House,Mumbai,Italian,2026-03-14,584,26,3,UPI,Delivered
+1738,3,Spice Hub,Delhi,Chinese,2026-02-28,1421,31,5,UPI,Delivered
+1739,111,Food Palace,Mumbai,South Indian,2026-08-28,1287,44,4,Debit Card,Delivered
+1740,238,Pizza Point,Bengaluru,South Indian,2026-01-02,475,89,4,Credit Card,Delivered
+1741,239,South Meals,Delhi,Indian,2026-07-07,752,37,4,Credit Card,Cancelled
+1742,274,South Meals,Bengaluru,Indian,2026-11-03,1391,15,2,Credit Card,Delivered
+1743,294,Burger House,Bengaluru,South Indian,2026-01-30,648,46,5,UPI,Delivered
+1744,227,South Meals,Pune,Fast Food,2026-09-24,1197,23,5,UPI,Delivered
+1745,15,Pizza Point,Mumbai,Italian,2026-04-18,172,29,4,UPI,Delivered
+1746,192,Pizza Point,Chennai,Fast Food,2026-11-28,407,42,4,Cash,Delivered
+1747,119,South Meals,Mumbai,Italian,2026-03-31,298,38,1,Cash,Delivered
+1748,28,Pizza Point,Chennai,South Indian,2026-07-24,1253,74,1,Debit Card,Delivered
+1749,202,Burger House,Mumbai,Indian,2026-08-08,671,49,3,UPI,Delivered
+1750,39,Spice Hub,Bengaluru,Indian,2026-04-04,890,41,3,Credit Card,Delivered
+1751,273,Burger House,Delhi,Fast Food,2026-04-13,1274,90,5,Credit Card,Cancelled
+1752,231,Burger House,Delhi,Indian,2026-08-11,1329,34,5,Debit Card,Delivered
+1753,86,Pizza Point,Pune,South Indian,2026-07-05,278,79,2,Credit Card,Delivered
+1754,126,Spice Hub,Chennai,Fast Food,2026-07-03,296,63,2,Debit Card,Delivered
+1755,300,Pizza Point,Chennai,Italian,2026-06-11,834,15,1,UPI,Delivered
+1756,25,Food Palace,Chennai,Indian,2026-09-04,188,24,3,Credit Card,Cancelled
+1757,145,Pizza Point,Bengaluru,Chinese,2026-01-31,898,61,1,UPI,Delivered
+1758,13,Pizza Point,Chennai,Indian,2026-02-21,887,73,1,Cash,Delivered
+1759,212,Pizza Point,Delhi,Italian,2026-03-17,847,76,3,Credit Card,Delivered
+1760,25,Spice Hub,Bengaluru,Fast Food,2026-10-05,1306,32,2,Cash,Delivered
+1761,68,Pizza Point,Mumbai,Italian,2026-02-09,308,60,3,Credit Card,Delivered
+1762,67,Spice Hub,Chennai,Chinese,2026-04-11,592,46,4,UPI,Delivered
+1763,233,South Meals,Chennai,South Indian,2026-04-21,1253,41,4,Debit Card,Delivered
+1764,109,Food Palace,Mumbai,Indian,2026-11-17,764,32,4,UPI,Delivered
+1765,146,Spice Hub,Chennai,Fast Food,2026-09-06,1136,53,5,UPI,Delivered
+1766,111,South Meals,Mumbai,South Indian,2026-07-10,970,63,2,UPI,Delivered
+1767,228,Spice Hub,Bengaluru,Italian,2026-07-01,831,58,2,Credit Card,Delivered
+1768,111,Spice Hub,Delhi,Fast Food,2026-07-28,1229,86,5,Debit Card,Delivered
+1769,34,Food Palace,Mumbai,South Indian,2026-01-22,1498,68,1,Cash,Delivered
+1770,111,Burger House,Pune,Fast Food,2026-06-15,797,48,4,UPI,Delivered
+1771,264,Burger House,Mumbai,Chinese,2026-04-09,1222,85,4,Credit Card,Delivered
+1772,236,Spice Hub,Chennai,Chinese,2026-07-27,693,50,1,Cash,Delivered
+1773,83,Pizza Point,Bengaluru,Indian,2026-01-08,985,32,3,UPI,Delivered
+1774,42,South Meals,Bengaluru,Indian,2026-07-09,951,52,3,Cash,Delivered
+1775,101,Pizza Point,Mumbai,Chinese,2026-06-24,1315,73,2,UPI,Delivered
+1776,6,Pizza Point,Delhi,Fast Food,2026-09-30,424,23,5,Cash,Delivered
+1777,180,Spice Hub,Pune,Chinese,2026-01-17,1078,87,2,Cash,Delivered
+1778,282,Spice Hub,Bengaluru,Indian,2026-03-31,1055,86,3,Debit Card,Delivered
+1779,226,Spice Hub,Chennai,Chinese,2026-05-21,993,65,1,Debit Card,Delivered
+1780,229,Spice Hub,Chennai,Chinese,2026-05-25,1490,49,2,UPI,Delivered
+1781,289,Burger House,Delhi,Fast Food,2026-06-15,1441,19,4,Credit Card,Delivered
+1782,150,Spice Hub,Bengaluru,South Indian,2026-03-19,243,28,4,Debit Card,Delivered
+1783,277,Burger House,Mumbai,Indian,2026-09-19,483,44,1,Cash,Delivered
+1784,198,Burger House,Chennai,Fast Food,2026-06-12,315,18,3,Debit Card,Delivered
+1785,70,Spice Hub,Delhi,Chinese,2026-01-14,1484,53,4,Debit Card,Delivered
+1786,112,Food Palace,Bengaluru,Chinese,2026-08-27,423,78,4,UPI,Delivered
+1787,4,South Meals,Bengaluru,South Indian,2026-03-13,1138,39,5,Debit Card,Delivered
+1788,95,Pizza Point,Bengaluru,Indian,2026-05-23,316,42,2,Debit Card,Delivered
+1789,152,Burger House,Bengaluru,Indian,2026-11-06,1050,90,3,Cash,Delivered
+1790,137,South Meals,Bengaluru,Italian,2026-10-10,282,80,2,Debit Card,Delivered
+1791,247,Food Palace,Chennai,Indian,2026-09-26,369,36,3,Cash,Delivered
+1792,243,Pizza Point,Delhi,South Indian,2026-08-29,1044,45,4,Debit Card,Delivered
+1793,31,Pizza Point,Bengaluru,Italian,2026-09-02,969,37,5,Debit Card,Delivered
+1794,40,Burger House,Pune,Italian,2026-06-12,566,62,2,Credit Card,Delivered
+1795,229,Spice Hub,Pune,Chinese,2026-03-01,404,34,4,Debit Card,Delivered
+1796,36,Food Palace,Delhi,Chinese,2026-01-06,1267,52,3,Cash,Delivered
+1797,223,Burger House,Mumbai,Indian,2026-07-16,210,69,2,Cash,Delivered
+1798,6,Food Palace,Mumbai,Italian,2026-02-27,1113,82,2,UPI,Delivered
+1799,220,Spice Hub,Mumbai,Chinese,2026-11-01,331,15,4,UPI,Delivered
+1800,75,Spice Hub,Pune,South Indian,2026-08-05,694,21,2,Credit Card,Cancelled
+1801,4,Burger House,Mumbai,Chinese,2026-01-26,1396,71,5,Cash,Delivered
+1802,134,Spice Hub,Chennai,Chinese,2026-10-30,272,26,5,Cash,Delivered
+1803,118,South Meals,Bengaluru,Italian,2026-01-05,1072,19,4,Cash,Cancelled
+1804,94,Pizza Point,Pune,Italian,2026-01-20,1130,64,3,Credit Card,Delivered
+1805,62,Burger House,Delhi,Fast Food,2026-07-17,1278,56,4,Cash,Delivered
+1806,194,Food Palace,Delhi,South Indian,2026-02-28,645,26,5,UPI,Delivered
+1807,203,South Meals,Bengaluru,Italian,2026-08-30,647,32,1,Credit Card,Delivered
+1808,26,Burger House,Pune,Indian,2026-05-26,617,80,1,UPI,Delivered
+1809,173,Spice Hub,Mumbai,South Indian,2026-09-30,1013,88,2,UPI,Delivered
+1810,300,Spice Hub,Mumbai,South Indian,2026-09-06,314,31,2,Credit Card,Delivered
+1811,133,Spice Hub,Chennai,Italian,2026-01-14,233,82,1,Debit Card,Delivered
+1812,118,Spice Hub,Chennai,South Indian,2026-01-13,384,85,5,Debit Card,Delivered
+1813,275,Food Palace,Mumbai,Italian,2026-02-13,1249,76,2,UPI,Delivered
+1814,212,South Meals,Delhi,Chinese,2026-01-19,785,55,4,Debit Card,Delivered
+1815,225,Pizza Point,Delhi,Fast Food,2026-03-04,1275,48,4,Cash,Delivered
+1816,20,Food Palace,Chennai,Chinese,2026-08-27,430,84,5,Credit Card,Delivered
+1817,113,Food Palace,Bengaluru,Italian,2026-04-10,1238,59,2,UPI,Cancelled
+1818,140,Pizza Point,Mumbai,Italian,2026-06-12,993,72,4,Cash,Delivered
+1819,47,Pizza Point,Chennai,Chinese,2026-05-02,1407,65,2,Debit Card,Delivered
+1820,1,Spice Hub,Chennai,Indian,2026-02-13,998,48,2,Cash,Delivered
+1821,90,Food Palace,Mumbai,Indian,2026-11-13,1198,58,4,Debit Card,Delivered
+1822,142,Burger House,Mumbai,Indian,2026-05-25,1289,29,1,UPI,Delivered
+1823,38,Pizza Point,Delhi,Italian,2026-11-23,1312,84,4,Cash,Cancelled
+1824,293,Pizza Point,Bengaluru,South Indian,2026-02-19,177,64,5,Credit Card,Delivered
+1825,139,South Meals,Bengaluru,Italian,2026-03-06,1046,46,3,UPI,Delivered
+1826,259,Burger House,Mumbai,South Indian,2026-10-15,787,81,4,Cash,Delivered
+1827,161,Burger House,Pune,Chinese,2026-06-13,120,17,2,Cash,Delivered
+1828,178,Pizza Point,Chennai,Fast Food,2026-05-21,665,88,2,Debit Card,Delivered
+1829,10,Spice Hub,Chennai,South Indian,2026-11-10,1307,65,4,UPI,Delivered
+1830,261,South Meals,Mumbai,Indian,2026-05-08,1345,81,3,UPI,Delivered
+1831,138,Burger House,Pune,Italian,2026-08-27,926,90,4,UPI,Delivered
+1832,172,Pizza Point,Delhi,Chinese,2026-11-20,1451,62,3,UPI,Delivered
+1833,13,Burger House,Mumbai,Indian,2026-10-23,278,31,3,Debit Card,Delivered
+1834,168,South Meals,Mumbai,Chinese,2026-07-06,1235,21,5,Credit Card,Delivered
+1835,130,South Meals,Chennai,Fast Food,2026-07-27,1182,27,2,UPI,Delivered
+1836,84,Food Palace,Mumbai,Italian,2026-08-08,1450,80,2,Debit Card,Delivered
+1837,101,Pizza Point,Mumbai,Italian,2026-07-09,1004,18,3,Credit Card,Delivered
+1838,273,South Meals,Mumbai,Fast Food,2026-10-11,768,24,2,Credit Card,Cancelled
+1839,265,Food Palace,Chennai,Italian,2026-08-25,290,31,1,Debit Card,Delivered
+1840,38,Food Palace,Delhi,South Indian,2026-07-13,1323,66,3,UPI,Cancelled
+1841,94,Burger House,Delhi,Chinese,2026-10-14,1435,20,2,Credit Card,Delivered
+1842,95,Burger House,Mumbai,Indian,2026-09-16,807,83,1,UPI,Cancelled
+1843,69,Food Palace,Chennai,Fast Food,2026-09-03,1158,88,5,UPI,Delivered
+1844,236,Burger House,Delhi,South Indian,2026-05-16,478,23,2,Cash,Cancelled
+1845,137,South Meals,Delhi,Indian,2026-10-07,486,35,1,UPI,Delivered
+1846,76,Spice Hub,Delhi,Indian,2026-09-28,336,38,4,Cash,Delivered
+1847,35,South Meals,Chennai,Fast Food,2026-06-20,715,18,4,Credit Card,Cancelled
+1848,1,Food Palace,Chennai,South Indian,2026-06-08,382,38,1,Debit Card,Delivered
+1849,296,Food Palace,Mumbai,Indian,2026-07-20,100,73,3,Cash,Delivered
+1850,60,South Meals,Bengaluru,Indian,2026-02-14,563,17,3,Debit Card,Delivered
+1851,267,Burger House,Delhi,South Indian,2026-09-21,1353,82,2,Credit Card,Cancelled
+1852,229,Burger House,Bengaluru,Italian,2026-03-12,1066,54,4,UPI,Delivered
+1853,270,Food Palace,Chennai,Indian,2026-04-13,271,62,3,Credit Card,Delivered
+1854,286,Pizza Point,Chennai,Chinese,2026-05-05,1210,68,3,Debit Card,Delivered
+1855,291,Burger House,Chennai,South Indian,2026-11-09,1246,49,4,Credit Card,Delivered
+1856,213,South Meals,Bengaluru,Indian,2026-10-13,942,70,5,UPI,Delivered
+1857,165,Burger House,Chennai,Fast Food,2026-08-18,1421,54,3,Credit Card,Delivered
+1858,5,South Meals,Mumbai,Chinese,2026-05-26,789,82,1,UPI,Delivered
+1859,78,Food Palace,Chennai,Indian,2026-07-16,674,60,2,Cash,Cancelled
+1860,62,Burger House,Pune,Chinese,2026-08-09,264,27,3,Debit Card,Delivered
+1861,132,South Meals,Bengaluru,Chinese,2026-03-01,482,41,3,UPI,Delivered
+1862,89,Food Palace,Pune,Italian,2026-04-08,308,20,5,UPI,Delivered
+1863,237,Pizza Point,Chennai,Chinese,2026-06-20,323,31,1,Credit Card,Delivered
+1864,42,South Meals,Mumbai,Italian,2026-06-22,102,50,2,Cash,Delivered
+1865,89,Pizza Point,Delhi,South Indian,2026-05-31,471,16,3,UPI,Delivered
+1866,296,Pizza Point,Chennai,Italian,2026-05-02,710,66,2,Cash,Delivered
+1867,295,Spice Hub,Mumbai,Fast Food,2026-04-18,215,80,4,Cash,Delivered
+1868,104,Burger House,Bengaluru,Indian,2026-01-04,1393,66,3,Credit Card,Delivered
+1869,14,South Meals,Pune,South Indian,2026-04-03,546,57,3,UPI,Delivered
+1870,288,Pizza Point,Pune,South Indian,2026-01-06,1491,36,4,Credit Card,Delivered
+1871,179,Spice Hub,Pune,Fast Food,2026-10-15,1376,69,5,Debit Card,Delivered
+1872,125,Food Palace,Bengaluru,Italian,2026-04-16,1440,81,3,Debit Card,Delivered
+1873,23,South Meals,Mumbai,Indian,2026-05-26,514,74,2,UPI,Delivered
+1874,63,Pizza Point,Bengaluru,Italian,2026-09-28,1218,72,1,Cash,Delivered
+1875,143,Burger House,Pune,Chinese,2026-04-06,991,26,2,UPI,Delivered
+1876,153,Spice Hub,Chennai,Italian,2026-08-17,1147,83,5,UPI,Delivered
+1877,145,Pizza Point,Delhi,South Indian,2026-07-21,762,53,1,Debit Card,Delivered
+1878,225,Burger House,Bengaluru,Indian,2026-07-31,1173,27,2,Debit Card,Delivered
+1879,104,Pizza Point,Bengaluru,Italian,2026-01-06,817,55,2,Cash,Delivered
+1880,104,South Meals,Mumbai,Indian,2026-04-22,1458,71,4,Cash,Delivered
+1881,39,South Meals,Mumbai,Indian,2026-11-19,1202,67,5,UPI,Delivered
+1882,198,South Meals,Bengaluru,Chinese,2026-04-16,1150,26,4,Credit Card,Delivered
+1883,134,Spice Hub,Pune,Chinese,2026-05-19,370,27,1,UPI,Delivered
+1884,67,South Meals,Delhi,South Indian,2026-10-26,661,88,4,Cash,Delivered
+1885,179,Burger House,Mumbai,Fast Food,2026-04-06,903,71,5,Credit Card,Delivered
+1886,42,Pizza Point,Pune,Indian,2026-10-24,346,54,3,Debit Card,Delivered
+1887,15,Food Palace,Chennai,Fast Food,2026-08-02,486,59,3,Cash,Delivered
+1888,111,Burger House,Mumbai,South Indian,2026-10-18,801,49,1,Cash,Delivered
+1889,157,Burger House,Pune,Indian,2026-01-22,658,17,3,Credit Card,Delivered
+1890,289,South Meals,Pune,Indian,2026-07-12,1072,19,4,Cash,Delivered
+1891,231,Spice Hub,Delhi,Fast Food,2026-05-30,1484,25,1,Cash,Delivered
+1892,157,Pizza Point,Delhi,Italian,2026-09-04,1083,85,5,Cash,Delivered
+1893,38,Spice Hub,Chennai,Chinese,2026-09-24,451,70,1,Cash,Delivered
+1894,97,Pizza Point,Pune,Italian,2026-09-08,1379,24,1,Cash,Delivered
+1895,289,Pizza Point,Pune,Fast Food,2026-01-03,1345,48,2,Cash,Delivered
+1896,254,Spice Hub,Delhi,Chinese,2026-11-12,852,81,2,Cash,Delivered
+1897,196,Burger House,Mumbai,Italian,2026-03-17,880,86,1,Cash,Delivered
+1898,86,Pizza Point,Mumbai,Chinese,2026-03-28,1124,45,3,Debit Card,Delivered
+1899,10,Spice Hub,Bengaluru,Indian,2026-09-27,645,89,2,Cash,Delivered
+1900,5,Pizza Point,Delhi,Italian,2026-08-13,178,85,5,Debit Card,Delivered
+1901,123,Food Palace,Bengaluru,Chinese,2026-01-18,1359,80,4,Debit Card,Delivered
+1902,118,Burger House,Delhi,Chinese,2026-04-23,433,84,2,UPI,Delivered
+1903,294,South Meals,Chennai,Chinese,2026-09-08,988,55,1,UPI,Delivered
+1904,159,Pizza Point,Pune,Italian,2026-08-21,1472,77,3,Debit Card,Delivered
+1905,228,Food Palace,Chennai,South Indian,2026-11-25,1221,46,4,Debit Card,Delivered
+1906,216,South Meals,Delhi,Italian,2026-10-06,1205,34,2,Cash,Delivered
+1907,184,South Meals,Pune,Fast Food,2026-07-21,601,71,3,UPI,Cancelled
+1908,15,Pizza Point,Mumbai,Italian,2026-03-24,864,64,3,Credit Card,Delivered
+1909,157,Spice Hub,Mumbai,Chinese,2026-05-05,1020,39,3,UPI,Delivered
+1910,136,Pizza Point,Bengaluru,Indian,2026-06-24,649,26,1,Debit Card,Cancelled
+1911,261,Food Palace,Delhi,Italian,2026-03-10,113,85,5,Debit Card,Delivered
+1912,157,South Meals,Delhi,Italian,2026-02-16,491,53,3,Cash,Delivered
+1913,47,Pizza Point,Mumbai,Chinese,2026-09-13,1470,31,4,Cash,Delivered
+1914,173,Spice Hub,Chennai,Indian,2026-08-03,409,59,2,UPI,Delivered
+1915,130,Pizza Point,Pune,Indian,2026-01-30,485,25,4,Cash,Delivered
+1916,95,Burger House,Chennai,Fast Food,2026-10-08,1332,84,1,Credit Card,Delivered
+1917,115,Spice Hub,Chennai,Italian,2026-08-25,1480,37,1,Credit Card,Delivered
+1918,243,Food Palace,Mumbai,Indian,2026-09-05,1073,84,4,Cash,Delivered
+1919,292,South Meals,Mumbai,Indian,2026-01-25,1217,52,5,Credit Card,Cancelled
+1920,282,Pizza Point,Mumbai,South Indian,2026-03-15,1216,16,1,Credit Card,Delivered
+1921,299,Spice Hub,Bengaluru,South Indian,2026-07-25,439,86,1,UPI,Delivered
+1922,283,Burger House,Chennai,Indian,2026-11-10,696,51,4,Credit Card,Delivered
+1923,69,Spice Hub,Delhi,Fast Food,2026-04-04,856,63,1,Debit Card,Delivered
+1924,148,Burger House,Pune,Indian,2026-05-07,1145,66,5,Debit Card,Delivered
+1925,11,Food Palace,Bengaluru,Chinese,2026-01-25,390,47,5,UPI,Cancelled
+1926,254,South Meals,Delhi,Italian,2026-11-30,405,36,5,Cash,Delivered
+1927,38,Food Palace,Chennai,Fast Food,2026-04-26,733,19,2,UPI,Delivered
+1928,134,Pizza Point,Mumbai,Chinese,2026-02-17,1251,32,5,Cash,Delivered
+1929,200,Spice Hub,Chennai,Fast Food,2026-08-14,724,52,5,Cash,Delivered
+1930,23,Burger House,Pune,Chinese,2026-09-23,1038,51,2,Cash,Delivered
+1931,218,Burger House,Bengaluru,Italian,2026-04-09,1396,78,3,Cash,Delivered
+1932,141,Spice Hub,Bengaluru,Italian,2026-01-11,947,24,1,Cash,Delivered
+1933,104,Spice Hub,Pune,South Indian,2026-03-26,541,56,5,UPI,Delivered
+1934,210,Pizza Point,Delhi,Chinese,2026-08-02,602,62,1,Cash,Delivered
+1935,111,Food Palace,Delhi,South Indian,2026-06-22,229,58,4,Credit Card,Delivered
+1936,104,Burger House,Bengaluru,Chinese,2026-07-28,1255,30,1,Credit Card,Delivered
+1937,171,Pizza Point,Bengaluru,South Indian,2026-03-05,696,68,2,Cash,Delivered
+1938,133,Food Palace,Mumbai,Italian,2026-09-15,961,49,1,Credit Card,Delivered
+1939,293,Pizza Point,Delhi,Fast Food,2026-11-28,692,42,1,Debit Card,Delivered
+1940,127,Burger House,Pune,South Indian,2026-05-01,1098,16,1,UPI,Cancelled
+1941,106,Spice Hub,Delhi,Chinese,2026-10-25,424,27,3,UPI,Cancelled
+1942,92,Spice Hub,Mumbai,Chinese,2026-02-23,1192,55,3,Cash,Delivered
+1943,287,Food Palace,Bengaluru,Italian,2026-11-27,547,73,4,Cash,Delivered
+1944,51,South Meals,Bengaluru,Chinese,2026-09-29,918,83,2,Debit Card,Delivered
+1945,29,Food Palace,Mumbai,Indian,2026-08-29,1288,67,1,Cash,Delivered
+1946,296,South Meals,Pune,Fast Food,2026-08-31,808,59,1,Credit Card,Delivered
+1947,297,Pizza Point,Bengaluru,South Indian,2026-01-18,364,34,1,Debit Card,Delivered
+1948,214,Pizza Point,Chennai,Fast Food,2026-07-06,711,38,1,Credit Card,Delivered
+1949,267,Burger House,Bengaluru,Italian,2026-05-24,1465,75,3,UPI,Cancelled
+1950,257,South Meals,Chennai,South Indian,2026-09-19,931,72,4,Credit Card,Delivered
+1951,101,Burger House,Mumbai,South Indian,2026-08-27,1401,41,5,UPI,Delivered
+1952,110,Spice Hub,Mumbai,Indian,2026-10-31,773,40,2,Credit Card,Delivered
+1953,182,South Meals,Bengaluru,Italian,2026-10-25,256,21,1,UPI,Delivered
+1954,1,Food Palace,Delhi,Chinese,2026-03-17,350,56,4,Cash,Delivered
+1955,55,Spice Hub,Chennai,Indian,2026-07-07,977,61,5,Credit Card,Delivered
+1956,149,Spice Hub,Pune,Indian,2026-11-29,629,67,4,UPI,Delivered
+1957,137,Food Palace,Bengaluru,Fast Food,2026-09-03,426,73,3,Credit Card,Delivered
+1958,202,Spice Hub,Pune,Fast Food,2026-05-10,1060,52,5,Debit Card,Delivered
+1959,117,South Meals,Bengaluru,Fast Food,2026-11-11,994,83,4,Cash,Delivered
+1960,154,Burger House,Delhi,Indian,2026-10-10,196,67,3,UPI,Delivered
+1961,291,Spice Hub,Delhi,Chinese,2026-03-20,612,29,4,Debit Card,Delivered
+1962,63,South Meals,Delhi,South Indian,2026-03-13,315,40,4,Credit Card,Delivered
+1963,244,Pizza Point,Delhi,Fast Food,2026-09-20,1255,62,5,Debit Card,Delivered
+1964,25,South Meals,Mumbai,Chinese,2026-07-10,1383,33,3,Credit Card,Delivered
+1965,90,Burger House,Mumbai,Italian,2026-03-04,224,23,1,Cash,Delivered
+1966,75,South Meals,Chennai,Fast Food,2026-01-12,1205,78,2,Debit Card,Delivered
+1967,294,Food Palace,Pune,South Indian,2026-05-21,1406,68,5,Cash,Delivered
+1968,210,Burger House,Bengaluru,Italian,2026-09-11,158,65,3,UPI,Delivered
+1969,17,Pizza Point,Bengaluru,Italian,2026-02-12,260,53,4,Credit Card,Delivered
+1970,128,Food Palace,Mumbai,South Indian,2026-01-17,383,18,3,Credit Card,Delivered
+1971,251,South Meals,Bengaluru,Fast Food,2026-03-04,205,17,2,Cash,Delivered
+1972,179,Burger House,Mumbai,Indian,2026-09-10,1228,78,2,Cash,Delivered
+1973,182,Pizza Point,Chennai,South Indian,2026-10-19,327,43,1,UPI,Delivered
+1974,152,Food Palace,Pune,South Indian,2026-01-08,417,25,1,Debit Card,Delivered
+1975,25,Pizza Point,Chennai,South Indian,2026-11-21,901,72,2,Credit Card,Delivered
+1976,180,South Meals,Delhi,Italian,2026-03-31,973,89,5,Credit Card,Delivered
+1977,198,Pizza Point,Delhi,Chinese,2026-07-27,571,41,5,UPI,Delivered
+1978,161,Spice Hub,Delhi,Indian,2026-10-19,1179,35,4,UPI,Delivered
+1979,177,Food Palace,Chennai,Fast Food,2026-10-11,724,53,1,Cash,Delivered
+1980,285,Pizza Point,Bengaluru,Fast Food,2026-04-28,112,60,4,Cash,Delivered
+1981,63,South Meals,Pune,Chinese,2026-06-24,1141,80,1,Debit Card,Delivered
+1982,150,South Meals,Delhi,South Indian,2026-03-17,793,50,2,UPI,Delivered
+1983,154,Pizza Point,Delhi,Indian,2026-04-11,1072,89,5,Debit Card,Delivered
+1984,156,South Meals,Delhi,Fast Food,2026-05-31,212,79,5,UPI,Delivered
+1985,49,Burger House,Pune,Fast Food,2026-09-27,328,77,2,Credit Card,Delivered
+1986,84,Burger House,Delhi,South Indian,2026-03-12,270,49,4,UPI,Delivered
+1987,177,Burger House,Pune,Chinese,2026-06-29,394,45,4,UPI,Delivered
+1988,148,Spice Hub,Delhi,Indian,2026-05-04,288,42,3,Credit Card,Cancelled
+1989,118,Pizza Point,Chennai,Chinese,2026-10-20,525,15,1,UPI,Delivered
+1990,63,Spice Hub,Chennai,Chinese,2026-10-12,1076,39,4,Debit Card,Delivered
+1991,189,South Meals,Pune,Indian,2026-07-14,1202,57,2,Cash,Delivered
+1992,49,Spice Hub,Chennai,Indian,2026-08-16,757,81,4,Cash,Delivered
+1993,257,South Meals,Pune,Fast Food,2026-10-02,1018,77,5,Debit Card,Delivered
+1994,224,South Meals,Chennai,Fast Food,2026-04-16,1305,65,1,Credit Card,Delivered
+1995,141,Food Palace,Chennai,Indian,2026-01-21,598,16,3,UPI,Cancelled
+1996,215,Burger House,Pune,Italian,2026-03-05,861,78,1,Debit Card,Delivered
+1997,211,South Meals,Bengaluru,Fast Food,2026-06-14,965,88,5,Cash,Delivered
+1998,32,Food Palace,Chennai,Italian,2026-01-27,925,83,5,Cash,Delivered
+1999,158,Burger House,Delhi,Indian,2026-11-07,170,23,5,Debit Card,Delivered
+2000,285,South Meals,Bengaluru,Fast Food,2026-10-12,347,16,5,Cash,Delivered
